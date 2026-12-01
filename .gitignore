@@ -1,0 +1,7 @@
+.env
+logs/
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+__pycache__/
+config/airflow.cfg
+idempotency/snapshots/*.json
