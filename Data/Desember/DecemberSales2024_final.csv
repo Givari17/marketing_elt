@@ -1,0 +1,445 @@
+order_id,total_qty,total_weight_gr,total_returned_qty,Total Diskon,product_categories,num_product_categories,Status Pesanan,Alasan Pembatalan,Opsi Pengiriman,Metode Pembayaran,Kota/Kabupaten,Provinsi,Ongkos Kirim Dibayar oleh Pembeli,Estimasi Potongan Biaya Pengiriman,Total Pembayaran,Perkiraan Ongkos Kirim,Waktu Pesanan Dibuat,Product Segment
+ORD_0003552,2,600,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,7500,0,45200,7500,2024-12-01 00:33,Hardware & Maintenance
+ORD_0003553,4,27800,0,0,"Mangkok, Other, Peralatan Makan, Tempat Nasi",4,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,43000,0,96445,43000,2024-12-01 05:28,Other/Unknown
+ORD_0003554,1,300,0,0,Spatula,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,0,0,0,8000,2024-12-01 05:46,Kitchenware
+ORD_0003555,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,17493,8000,2024-12-01 10:01,Household
+ORD_0003556,2,1180,0,0,"Celengan, Other",2,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. TANGERANG,BANTEN,8000,0,32925,8000,2024-12-01 13:19,Other/Unknown
+ORD_0003557,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,48468,8000,2024-12-01 14:33,Household
+ORD_0003558,1,50,0,0,Aksesoris ID Card,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. OGAN KOMERING ILIR,SUMATERA SELATAN,7500,30000,20524,37500,2024-12-01 17:01,Office & Personal Accessories
+ORD_0003559,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,10000,42184,10000,2024-12-01 17:49,Household
+ORD_0003560,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. GORONTALO,GORONTALO,0,0,0,66000,2024-12-01 19:33,Household
+ORD_0003561,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. TANGERANG,BANTEN,0,8000,15850,8000,2024-12-01 19:46,Household
+ORD_0003562,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,26900,8000,2024-12-01 21:42,Household
+ORD_0003563,1,700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,34280,8000,2024-12-01 22:19,Household
+ORD_0003564,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,8000,0,28800,8000,2024-12-02 01:03,Household
+ORD_0003565,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA PUSAT,DKI JAKARTA,8000,0,40520,8000,2024-12-02 11:02,Kitchenware
+ORD_0003566,10,2000,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA SAMARINDA,KALIMANTAN TIMUR,106000,20000,267240,126000,2024-12-02 11:44,Kitchenware
+ORD_0003567,1,2000,0,0,Nampan / Tray,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,65000,0,143342,65000,2024-12-02 11:45,Kitchenware
+ORD_0003568,2,2000,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,0,0,0,8000,2024-12-02 14:05,Household
+ORD_0003569,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BATANG,JAWA TENGAH,22500,0,42428,22500,2024-12-02 19:12,Household
+ORD_0003570,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. BOGOR,JAWA BARAT,0,8000,16000,8000,2024-12-02 20:48,Kitchenware
+ORD_0003571,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,0,8000,16900,8000,2024-12-03 06:44,Household
+ORD_0003572,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. BERAU,KALIMANTAN TIMUR,132000,0,204880,132000,2024-12-03 06:57,Household
+ORD_0003573,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,0,10000,18179,10000,2024-12-03 09:21,Household
+ORD_0003574,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-JNE Reguler,SeaBank Bayar Instan,KOTA JAKARTA SELATAN,DKI JAKARTA,0,10000,23500,10000,2024-12-03 14:02,Kitchenware
+ORD_0003575,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,26896,8000,2024-12-03 14:22,Household
+ORD_0003576,1,500,0,0,Other,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. MALANG,JAWA TIMUR,0,0,0,23500,2024-12-03 15:10,Household
+ORD_0003577,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-J&T Express,SeaBank Bayar Instan,KAB. TANGERANG,BANTEN,9500,0,30300,9500,2024-12-03 15:43,Household
+ORD_0003578,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA PUSAT,DKI JAKARTA,9000,0,39224,9000,2024-12-03 16:34,Kitchenware
+ORD_0003579,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CIREBON,JAWA BARAT,0,0,0,15500,2024-12-03 20:05,Kitchenware
+ORD_0003580,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,25900,8000,2024-12-03 20:15,Household
+ORD_0003581,3,3150,0,0,"Celengan, Other",2,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. LEBAK,BANTEN,3000,10000,46800,13000,2024-12-03 20:25,Other/Unknown
+ORD_0003582,1,1100,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GIANYAR,BALI,33500,0,72240,33500,2024-12-03 20:41,Household
+ORD_0003583,1,12000,0,0,Seal / Baut / Roof,1,Selesai,,Instant (Versi Lama)-GrabExpress Instant (Versi Lama),SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,0,34000,1314000,34000,2024-12-03 23:45,Hardware & Maintenance
+ORD_0003584,3,1800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KAB. PANDEGLANG,BANTEN,13000,0,48218,13000,2024-12-04 01:06,Kitchenware
+ORD_0003585,4,4200,0,0,"Celengan, Sapu / Pembersih Lantai",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,16000,0,80040,16000,2024-12-04 06:51,Other/Unknown
+ORD_0003586,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA DEPOK,JAWA BARAT,8000,0,24000,8000,2024-12-04 07:22,Kitchenware
+ORD_0003587,1,400,0,0,Pisau / Alat Potong,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BULUKUMBA,SULAWESI SELATAN,53000,0,128920,53000,2024-12-04 07:37,Kitchenware
+ORD_0003588,2,1400,0,0,"Celengan, Sapu / Pembersih Lantai",2,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA TANGERANG SELATAN,BANTEN,0,8000,30800,8000,2024-12-04 09:07,Other/Unknown
+ORD_0003589,2,1000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. INDRAMAYU,JAWA BARAT,20000,0,61600,20000,2024-12-04 09:50,Household
+ORD_0003590,1,200,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG BARAT,JAWA BARAT,9000,0,20000,9000,2024-12-04 11:19,Household
+ORD_0003591,2,1000,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,0,0,0,7500,2024-12-04 13:18,Household
+ORD_0003592,1,2600,0,0,Keranjang,1,Batal,Dibatalkan oleh Pembeli. Alasan: Proses pembayaran sulit,Kargo,Online Payment,KOTA BOGOR,JAWA BARAT,0,0,0,15000,2024-12-04 13:35,Household
+ORD_0003593,1,2600,0,0,Keranjang,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA BOGOR,JAWA BARAT,15000,0,31209,15000,2024-12-04 13:45,Household
+ORD_0003594,1,700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,25960,8000,2024-12-04 14:01,Household
+ORD_0003595,17,10800,0,0,"Peralatan Makan, Toples / Sealware",2,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Kargo-J&T Cargo,Saldo ShopeePay,KAB. SIDOARJO,JAWA TIMUR,0,0,0,25000,2024-12-04 15:37,Other/Unknown
+ORD_0003596,2,1500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,33800,8000,2024-12-04 16:04,Household
+ORD_0003597,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,8000,0,28800,8000,2024-12-04 16:37,Household
+ORD_0003598,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,8000,0,40520,8000,2024-12-04 17:11,Kitchenware
+ORD_0003599,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,45720,8000,2024-12-04 18:15,Household
+ORD_0003600,6,3600,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. MUKO MUKO,BENGKULU,0,0,0,51000,2024-12-04 19:15,Kitchenware
+ORD_0003601,1,1400,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,16000,0,74840,16000,2024-12-04 20:00,Household
+ORD_0003602,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,8000,15850,8000,2024-12-04 20:37,Household
+ORD_0003603,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOJONEGORO,JAWA TIMUR,22000,0,40506,22000,2024-12-04 20:43,Household
+ORD_0003604,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,8000,0,25900,8000,2024-12-04 21:14,Household
+ORD_0003605,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,0,0,0,8000,2024-12-04 21:18,Household
+ORD_0003606,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG,JAWA BARAT,0,9000,17500,9000,2024-12-04 21:18,Household
+ORD_0003607,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,8000,0,22502,8000,2024-12-04 21:31,Household
+ORD_0003608,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,0,0,0,8000,2024-12-04 21:38,Household
+ORD_0003609,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,8000,0,47800,8000,2024-12-04 21:41,Household
+ORD_0003610,2,3400,0,0,Rak / Rak Serbaguna,1,Selesai,,Kargo-J&T Cargo,Saldo ShopeePay,KAB. PURWOREJO,JAWA TENGAH,5000,20000,124981,25000,2024-12-05 07:50,Household
+ORD_0003611,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA CILEGON,BANTEN,7500,0,37000,7500,2024-12-05 08:44,Household
+ORD_0003612,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BOGOR,JAWA BARAT,8000,0,27000,8000,2024-12-05 08:49,Household
+ORD_0003613,2,400,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GARUT,JAWA BARAT,0,0,0,15500,2024-12-05 11:06,Kitchenware
+ORD_0003614,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GARUT,JAWA BARAT,15500,0,48320,15500,2024-12-05 11:39,Kitchenware
+ORD_0003615,3,600,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. BOLAANG MONGONDOW SELATAN,SULAWESI UTARA,0,0,0,70000,2024-12-05 12:05,Kitchenware
+ORD_0003616,3,3600,0,0,"Celengan, Sapu / Pembersih Lantai",2,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah Voucher,Hemat Kargo,Online Payment,KAB. KARAWANG,JAWA BARAT,0,0,0,10000,2024-12-05 12:47,Other/Unknown
+ORD_0003617,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. KARAWANG,JAWA BARAT,10000,0,47700,10000,2024-12-05 13:36,Household
+ORD_0003618,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDAR LAMPUNG,LAMPUNG,0,16000,18680,16000,2024-12-05 15:05,bathroom equipment
+ORD_0003619,3,900,0,0,Seal / Baut / Roof,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,Online Payment,KOTA TANGERANG SELATAN,BANTEN,0,0,0,8000,2024-12-05 16:23,Hardware & Maintenance
+ORD_0003620,3,900,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TANGERANG SELATAN,BANTEN,8000,0,62500,8000,2024-12-05 16:25,Hardware & Maintenance
+ORD_0003621,40,8000,0,0,Lunch Box / Rantang,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA UTARA,DKI JAKARTA,0,0,0,21000,2024-12-05 16:52,Kitchenware
+ORD_0003622,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,8000,0,29912,8000,2024-12-05 17:38,Household
+ORD_0003623,2,100,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KEDIRI,JAWA TIMUR,0,18000,10000,18000,2024-12-05 18:08,Household
+ORD_0003624,4,800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. SUKOHARJO,JAWA TENGAH,22500,0,83500,22500,2024-12-05 18:51,Kitchenware
+ORD_0003625,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA BEKASI,JAWA BARAT,8000,0,21147,8000,2024-12-05 19:21,Household
+ORD_0003626,3,1500,0,0,"Mangkok Sambal / Saus, Other, Saringan / Strainer",3,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,8000,0,40000,8000,2024-12-05 19:25,Other/Unknown
+ORD_0003627,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KAB. PESISIR SELATAN,SUMATERA BARAT,48000,0,79780,48000,2024-12-05 19:29,Kitchenware
+ORD_0003628,2,2000,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,0,0,8000,2024-12-05 19:56,Household
+ORD_0003629,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,0,8000,18576,8000,2024-12-05 20:01,Household
+ORD_0003630,1,500,0,0,Celengan,1,Selesai,,Agen SPX Express,SeaBank Bayar Instan,KAB. KETAPANG,KALIMANTAN BARAT,16000,10000,36172,26000,2024-12-05 20:13,Household
+ORD_0003631,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,8000,17000,8000,2024-12-05 20:24,Household
+ORD_0003632,2,160,0,0,Peralatan Makan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-05 20:45,Kitchenware
+ORD_0003633,3,1500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,15000,0,78376,15000,2024-12-05 20:53,Household
+ORD_0003634,1,500,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Reguler (Cashless),SeaBank Bayar Instan,KOTA BOGOR,JAWA BARAT,0,0,0,9500,2024-12-06 00:07,Household
+ORD_0003635,2,1400,0,0,"Botol / Gelas / Mug, Keranjang",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CIANJUR,JAWA BARAT,0,12000,18888,12000,2024-12-06 05:16,Other/Unknown
+ORD_0003636,1,4000,0,0,Seal / Baut / Roof,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Instant (Versi Lama),SeaBank Bayar Instan,KOTA TANGERANG,BANTEN,0,0,0,36000,2024-12-06 07:58,Hardware & Maintenance
+ORD_0003637,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),SeaBank Bayar Instan,KOTA TANGERANG,BANTEN,16000,20000,367000,36000,2024-12-06 08:00,Hardware & Maintenance
+ORD_0003638,3,3900,0,0,"Celengan, Keranjang",2,Selesai,,Same Day-GoSend Same Day,Saldo ShopeePay,KAB. TANGERANG,BANTEN,31500,0,80300,31500,2024-12-06 10:12,Other/Unknown
+ORD_0003639,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. BOGOR,JAWA BARAT,15000,0,81357,15000,2024-12-06 10:23,Household
+ORD_0003640,3,900,0,0,Seal / Baut / Roof,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA PONTIANAK,KALIMANTAN BARAT,37000,0,94080,37000,2024-12-06 10:24,Hardware & Maintenance
+ORD_0003641,14,30580,0,0,"Keranjang, Mangkok Sambal / Saus, Other, Peralatan Makan, Spatula",5,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,4000,20000,155000,24000,2024-12-06 11:49,Other/Unknown
+ORD_0003642,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Hemat Kargo,SeaBank Bayar Instan,KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-06 12:07,Household
+ORD_0003643,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,SeaBank Bayar Instan,KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-06 12:10,Household
+ORD_0003644,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,16000,0,85240,16000,2024-12-06 12:11,Household
+ORD_0003645,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Reguler (Cashless),SeaBank Bayar Instan,KOTA BEKASI,JAWA BARAT,0,0,0,9500,2024-12-06 12:13,Household
+ORD_0003646,1,500,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Reguler (Cashless),SPayLater,KOTA BEKASI,JAWA BARAT,0,0,0,9500,2024-12-06 12:19,Household
+ORD_0003647,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,SPayLater,KOTA BEKASI,JAWA BARAT,9500,0,31098,9500,2024-12-06 13:33,Household
+ORD_0003648,3,1500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,16000,0,66019,16000,2024-12-06 13:37,Household
+ORD_0003649,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. TANGERANG,BANTEN,0,15000,352000,15000,2024-12-06 13:45,Hardware & Maintenance
+ORD_0003650,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Agen SPX Express,COD (Bayar di Tempat),KAB. MUSI BANYUASIN,SUMATERA SELATAN,0,0,0,23000,2024-12-06 14:34,Kitchenware
+ORD_0003651,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,40885,8000,2024-12-06 17:42,Household
+ORD_0003652,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,8000,40600,8000,2024-12-06 19:42,Household
+ORD_0003653,5,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PADANG,SUMATERA BARAT,0,21000,78000,21000,2024-12-06 20:55,Kitchenware
+ORD_0003654,2,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,41000,8000,2024-12-06 21:29,Kitchenware
+ORD_0003655,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,23850,8000,2024-12-06 22:20,Household
+ORD_0003656,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,24920,8000,2024-12-07 01:35,Kitchenware
+ORD_0003657,13,14460,0,0,"Celengan, Other, Peralatan Makan",3,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,20000,20000,125306,40000,2024-12-07 09:12,Other/Unknown
+ORD_0003658,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA SELATAN,DKI JAKARTA,0,8000,18000,8000,2024-12-07 10:26,Household
+ORD_0003659,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG BARAT,JAWA BARAT,9000,0,28040,9000,2024-12-07 10:35,Household
+ORD_0003660,1,1000,0,0,Teko / Jug,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,23920,8000,2024-12-07 10:53,Kitchenware
+ORD_0003661,1,350,0,0,Stempel / Alat Kantor,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,8000,130360,8000,2024-12-07 13:07,Office & Personal Accessories
+ORD_0003662,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CIREBON,JAWA BARAT,8500,0,30432,8500,2024-12-07 15:47,Household
+ORD_0003663,2,1000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,10000,0,50600,10000,2024-12-07 16:08,Household
+ORD_0003664,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,40520,8000,2024-12-07 16:56,Kitchenware
+ORD_0003665,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. PURBALINGGA,JAWA TENGAH,3000,15000,19720,18000,2024-12-07 18:16,Kitchenware
+ORD_0003666,2,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,17000,30000,17000,2024-12-07 18:55,Kitchenware
+ORD_0003667,4,1600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA PALEMBANG,SUMATERA SELATAN,7000,10000,67060,17000,2024-12-07 21:16,Kitchenware
+ORD_0003668,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA DEPOK,JAWA BARAT,8000,0,28800,8000,2024-12-08 06:23,Household
+ORD_0003669,3,4500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Same Day-GoSend Same Day,SPayLater,KAB. TANGERANG,BANTEN,0,0,0,31500,2024-12-08 06:58,Household
+ORD_0003670,2,2000,0,0,Celengan,1,Selesai,,Same Day-GoSend Same Day,SPayLater,KAB. TANGERANG,BANTEN,31500,0,72993,31500,2024-12-08 07:00,Household
+ORD_0003671,3,2600,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,SPayLater,KOTA TANGERANG,BANTEN,0,0,0,8000,2024-12-08 08:25,Household
+ORD_0003672,20,4000,0,0,Nampan / Tray,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Online Payment,KOTA TANGERANG SELATAN,BANTEN,28000,20000,160000,48000,2024-12-08 13:30,Kitchenware
+ORD_0003673,1,1700,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANJARBARU,KALIMANTAN SELATAN,0,0,0,74000,2024-12-08 13:42,Household
+ORD_0003674,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-08 14:05,Household
+ORD_0003675,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. PURWOREJO,JAWA TENGAH,36000,0,106040,36000,2024-12-08 17:17,Household
+ORD_0003676,1,1000,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALOPO,SULAWESI SELATAN,22500,30000,59800,52500,2024-12-08 17:46,Household
+ORD_0003677,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUKABUMI,JAWA BARAT,15500,0,32564,15500,2024-12-08 18:56,Household
+ORD_0003678,1,200,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,8000,0,28040,8000,2024-12-08 19:27,Household
+ORD_0003679,4,1200,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,8000,0,82120,8000,2024-12-08 19:46,Hardware & Maintenance
+ORD_0003680,4,1950,0,0,"Mangkok Sambal / Saus, Other, Plastik / Wadah Plastik",3,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,52000,8000,2024-12-08 20:36,Other/Unknown
+ORD_0003681,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG,JAWA BARAT,9000,0,41560,9000,2024-12-08 22:32,Kitchenware
+ORD_0003682,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BANDUNG,JAWA BARAT,9000,0,29800,9000,2024-12-09 05:38,Household
+ORD_0003683,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,27000,8000,2024-12-09 08:49,Household
+ORD_0003684,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA MEDAN,SUMATERA UTARA,23000,0,37900,23000,2024-12-09 09:07,Household
+ORD_0003685,5,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. MURUNG RAYA,KALIMANTAN TENGAH,26500,30000,105560,56500,2024-12-09 09:53,Kitchenware
+ORD_0003686,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,8000,0,24764,8000,2024-12-09 09:58,Household
+ORD_0003687,1,1700,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,0,0,34000,2024-12-09 10:13,Household
+ORD_0003688,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Proses pembayaran sulit,Hemat Kargo,SPayLater,KAB. BADUNG,BALI,0,0,0,30500,2024-12-09 12:13,Kitchenware
+ORD_0003689,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. BADUNG,BALI,0,30500,16000,30500,2024-12-09 12:16,Kitchenware
+ORD_0003690,4,3600,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,20000,0,85120,20000,2024-12-09 12:26,Household
+ORD_0003691,1,300,0,0,Spatula,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. MUARA ENIM,SUMATERA SELATAN,0,0,0,35500,2024-12-09 12:33,Kitchenware
+ORD_0003692,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,12000,0,32800,12000,2024-12-09 13:29,Household
+ORD_0003693,2,400,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,8000,2024-12-09 13:47,Kitchenware
+ORD_0003694,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,40520,8000,2024-12-09 13:53,Kitchenware
+ORD_0003695,3,1600,0,0,"Mangkok Sambal / Saus, Peralatan Makan",2,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,72000,8000,2024-12-09 14:30,Other/Unknown
+ORD_0003696,20,4000,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA SEMARANG,JAWA TENGAH,4000,20000,135000,24000,2024-12-09 17:15,Kitchenware
+ORD_0003697,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA TANGERANG,BANTEN,8000,0,28160,8000,2024-12-09 17:47,Household
+ORD_0003698,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TASIKMALAYA,JAWA BARAT,0,11500,16600,11500,2024-12-09 18:33,Kitchenware
+ORD_0003699,1,300,0,0,Seal / Baut / Roof,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,SeaBank Bayar Instan,KOTA JAKARTA BARAT,DKI JAKARTA,0,0,0,8000,2024-12-09 22:28,Hardware & Maintenance
+ORD_0003700,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. KARAWANG,JAWA BARAT,20000,0,86000,20000,2024-12-10 08:06,Household
+ORD_0003701,1,400,0,0,Celengan,1,Selesai,,Agen SPX Express,COD (Bayar di Tempat),KAB. KUNINGAN,JAWA BARAT,9500,0,20136,9500,2024-12-10 09:03,Household
+ORD_0003702,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SERANG,BANTEN,13000,0,32200,13000,2024-12-10 10:25,bathroom equipment
+ORD_0003703,5,5400,0,0,"Celengan, Other, Peralatan Makan, Toples / Sealware",4,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,SPayLater,KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,8000,2024-12-10 14:51,Other/Unknown
+ORD_0003704,2,240,0,0,Botol / Gelas / Mug,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. MAJALENGKA,JAWA BARAT,17000,0,27000,17000,2024-12-10 15:05,Kitchenware
+ORD_0003705,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,SPayLater,KOTA BANDUNG,JAWA BARAT,0,0,0,10000,2024-12-10 16:16,Household
+ORD_0003706,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA BANDUNG,JAWA BARAT,10000,0,27735,10000,2024-12-10 16:19,Household
+ORD_0003707,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SERANG,BANTEN,13000,0,32200,13000,2024-12-10 18:08,bathroom equipment
+ORD_0003708,1,300,0,0,Spatula,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,0,8000,15500,8000,2024-12-10 19:09,Kitchenware
+ORD_0003709,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,0,8000,20592,8000,2024-12-10 21:18,Household
+ORD_0003710,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,0,8000,18514,8000,2024-12-10 21:46,Household
+ORD_0003711,5,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. KUBU RAYA,KALIMANTAN BARAT,30000,0,105460,30000,2024-12-11 21:09,Kitchenware
+ORD_0003712,1,250,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,0,8000,7842,8000,2024-12-11 22:11,Household
+ORD_0003713,2,1200,0,0,"Celengan, Perlengkapan Packing",2,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. CIREBON,JAWA BARAT,15500,0,38400,15500,2024-12-11 22:21,Other/Unknown
+ORD_0003714,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. LEBAK,BANTEN,13000,0,35112,13000,2024-12-11 22:37,Household
+ORD_0003715,3,3900,0,0,Plastik / Wadah Plastik,1,Selesai,,Kargo-J&T Cargo,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,15000,136000,15000,2024-12-11 22:48,Household
+ORD_0003716,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,8000,0,26500,8000,2024-12-11 05:40,Household
+ORD_0003717,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,10000,20800,10000,2024-12-11 08:40,Household
+ORD_0003718,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,8000,0,38000,8000,2024-12-11 11:32,Kitchenware
+ORD_0003719,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. SAMBAS,KALIMANTAN BARAT,55000,40000,120000,95000,2024-12-11 11:32,Household
+ORD_0003720,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Reguler (Cashless)-J&T Express,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,10000,0,29080,10000,2024-12-11 11:45,bathroom equipment
+ORD_0003721,2,8000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,1000,20000,674000,21000,2024-12-11 12:36,Hardware & Maintenance
+ORD_0003722,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA BOGOR,JAWA BARAT,8000,0,27500,8000,2024-12-11 12:45,Household
+ORD_0003723,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,24920,8000,2024-12-11 14:49,Kitchenware
+ORD_0003724,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,38700,8000,2024-12-11 16:00,Household
+ORD_0003725,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA CIMAHI,JAWA BARAT,0,9000,18000,9000,2024-12-11 18:17,Household
+ORD_0003726,4,2400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. WONOSOBO,JAWA TENGAH,7000,15000,68995,22000,2024-12-11 19:53,Kitchenware
+ORD_0003727,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. INDRAMAYU,JAWA BARAT,20000,0,53000,20000,2024-12-11 20:11,Kitchenware
+ORD_0003728,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. PANDEGLANG,BANTEN,0,16000,32200,16000,2024-12-12 00:08,Kitchenware
+ORD_0003729,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,17900,10000,2024-12-12 00:11,Household
+ORD_0003730,2,800,0,0,"Keranjang, Perlengkapan Packing",2,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA CIREBON,JAWA BARAT,0,14000,13161,14000,2024-12-12 00:14,Other/Unknown
+ORD_0003731,1,50,0,0,Aksesoris Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,6200,8000,2024-12-12 00:17,bathroom equipment
+ORD_0003732,5,1000,0,0,Other,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,0,0,10000,2024-12-12 00:18,Household
+ORD_0003733,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA MEDAN,SUMATERA UTARA,32000,20000,47736,52000,2024-12-12 00:20,Household
+ORD_0003734,2,600,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah Voucher,Hemat Kargo,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,8000,2024-12-12 00:26,Kitchenware
+ORD_0003735,2,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,31000,8000,2024-12-12 00:36,Kitchenware
+ORD_0003736,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA CIREBON,JAWA BARAT,0,8500,30948,8500,2024-12-12 00:55,Kitchenware
+ORD_0003737,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. TANGERANG,BANTEN,0,8000,30802,8000,2024-12-12 01:05,Kitchenware
+ORD_0003738,2,2000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-J&T Express,COD (Bayar di Tempat),KAB. SAROLANGUN,JAMBI,0,38000,36726,38000,2024-12-12 01:50,Household
+ORD_0003739,1,400,0,0,Tempat Nasi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,0,8000,13458,8000,2024-12-12 02:01,Kitchenware
+ORD_0003740,1,1400,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA PALEMBANG,SUMATERA SELATAN,0,34000,55458,34000,2024-12-12 02:49,Household
+ORD_0003741,1,350,0,0,Peralatan Makan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA CIREBON,JAWA BARAT,0,8500,16817,8500,2024-12-12 02:53,Kitchenware
+ORD_0003742,2,800,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. TEGAL,JAWA TENGAH,0,16000,31200,16000,2024-12-12 05:01,Kitchenware
+ORD_0003743,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,21592,8000,2024-12-12 05:13,Household
+ORD_0003744,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. MAJALENGKA,JAWA BARAT,0,19000,15986,19000,2024-12-12 05:41,Kitchenware
+ORD_0003745,2,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BEKASI,JAWA BARAT,8000,0,40000,8000,2024-12-12 05:46,Kitchenware
+ORD_0003746,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. KEBUMEN,JAWA TENGAH,0,17000,15985,17000,2024-12-12 05:50,Kitchenware
+ORD_0003747,2,600,0,0,Peralatan Kamar Mandi,1,Batal,Dibatalkan oleh Pembeli. Alasan: Menemukan yang lebih murah,Hemat Kargo,Online Payment,KAB. BANDUNG,JAWA BARAT,0,0,0,9000,2024-12-12 06:21,bathroom equipment
+ORD_0003748,3,2100,0,0,"Keranjang, Mangkok Sambal / Saus",2,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,0,8000,42000,8000,2024-12-12 06:27,Other/Unknown
+ORD_0003749,8,8050,0,0,"Botol / Gelas / Mug, Mangkok Sambal / Saus, Other, Plastik / Wadah Plastik",4,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. MERANGIN,JAMBI,0,0,0,36500,2024-12-12 07:00,Other/Unknown
+ORD_0003750,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,0,16000,68600,16000,2024-12-12 08:03,Household
+ORD_0003751,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KOTA BANDA ACEH,NANGGROE ACEH DARUSSALAM (NAD),0,29000,32200,29000,2024-12-12 08:18,Kitchenware
+ORD_0003752,2,6200,0,0,Rak / Rak Serbaguna,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. SRAGEN,JAWA TENGAH,5000,20000,117862,25000,2024-12-12 08:26,Household
+ORD_0003753,2,800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,17000,32200,17000,2024-12-12 08:28,Kitchenware
+ORD_0003754,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BANJAR,JAWA BARAT,0,16000,20800,16000,2024-12-12 08:31,Household
+ORD_0003755,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DENPASAR,BALI,0,23000,32200,23000,2024-12-12 08:32,Kitchenware
+ORD_0003756,1,600,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUBANG,JAWA BARAT,0,17000,23012,17000,2024-12-12 09:07,Household
+ORD_0003757,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,0,8000,16000,8000,2024-12-12 10:07,Kitchenware
+ORD_0003758,1,700,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA BOGOR,JAWA BARAT,0,8000,15348,8000,2024-12-12 10:48,Kitchenware
+ORD_0003759,2,760,0,0,"Keranjang, Peralatan Makan",2,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,8000,15000,8000,2024-12-12 10:52,Other/Unknown
+ORD_0003760,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BEKASI,JAWA BARAT,0,8000,21800,8000,2024-12-12 11:07,Household
+ORD_0003761,5,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. BUOL,SULAWESI TENGAH,40500,40000,121120,80500,2024-12-12 11:43,Kitchenware
+ORD_0003762,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,17000,16600,17000,2024-12-12 11:54,Kitchenware
+ORD_0003763,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,0,8000,16600,8000,2024-12-12 12:05,Kitchenware
+ORD_0003764,1,600,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KAB. BANDUNG BARAT,JAWA BARAT,4500,5000,22210,9500,2024-12-12 12:28,Household
+ORD_0003765,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA PUSAT,DKI JAKARTA,4000,5000,41388,9000,2024-12-12 12:44,Household
+ORD_0003766,2,1800,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,3000,5000,27844,8000,2024-12-12 12:59,Household
+ORD_0003767,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,3000,5000,33000,8000,2024-12-12 13:06,Kitchenware
+ORD_0003768,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA UTARA,DKI JAKARTA,0,0,0,8000,2024-12-12 13:16,Household
+ORD_0003769,1,600,0,0,Aksesoris ID Card,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA DUMAI,RIAU,4500,40000,170500,44500,2024-12-12 13:19,Office & Personal Accessories
+ORD_0003770,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GARUT,JAWA BARAT,0,0,0,16500,2024-12-12 13:25,Household
+ORD_0003771,16,3200,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. TANGERANG,BANTEN,15000,0,117360,15000,2024-12-12 13:48,Kitchenware
+ORD_0003772,1,500,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,5000,5000,16600,10000,2024-12-12 14:08,Household
+ORD_0003773,1,700,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-12 16:05,Household
+ORD_0003774,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,7000,5000,25960,12000,2024-12-12 17:50,Household
+ORD_0003775,1,400,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA DEPOK,JAWA BARAT,3000,5000,16000,8000,2024-12-12 17:57,Household
+ORD_0003776,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,3000,5000,21800,8000,2024-12-12 18:15,Household
+ORD_0003777,1,1000,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. LEBAK,BANTEN,0,0,0,13000,2024-12-12 18:57,Household
+ORD_0003778,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,7000,5000,28872,12000,2024-12-12 19:09,Household
+ORD_0003779,20,5000,0,0,Lunch Box / Rantang,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA DEPOK,JAWA BARAT,0,15000,262000,15000,2024-12-12 19:09,Kitchenware
+ORD_0003780,1,1200,0,0,Toples / Sealware,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA UTARA,DKI JAKARTA,3000,5000,44000,8000,2024-12-12 19:48,Kitchenware
+ORD_0003781,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,0,0,8000,2024-12-12 20:36,Household
+ORD_0003782,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,3000,5000,19720,8000,2024-12-12 21:32,Kitchenware
+ORD_0003783,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,3000,5000,18213,8000,2024-12-12 21:46,Household
+ORD_0003784,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BOGOR,JAWA BARAT,3000,5000,32824,8000,2024-12-12 22:27,Household
+ORD_0003785,3,3600,0,0,Toples / Sealware,1,Selesai,,Kargo-J&T Cargo,Saldo ShopeePay,KAB. SERANG,BANTEN,0,20000,121000,20000,2024-12-13 00:45,Kitchenware
+ORD_0003786,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA TANGERANG,BANTEN,0,8000,20800,8000,2024-12-13 06:44,Household
+ORD_0003787,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,0,8000,17995,8000,2024-12-13 07:30,Household
+ORD_0003788,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAMBI,JAMBI,20000,0,53000,20000,2024-12-13 08:29,Kitchenware
+ORD_0003789,5,5520,0,0,"Peralatan Makan, Saringan / Strainer, Sikat / Pembersih, Teko / Jug",4,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,0,0,0,16000,2024-12-13 11:07,Other/Unknown
+ORD_0003790,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Online Payment,KAB. SUMBAWA,NUSA TENGGARA BARAT (NTB),0,0,0,39500,2024-12-13 12:55,Kitchenware
+ORD_0003791,10,5000,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah Voucher,Kargo,Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,15000,2024-12-13 13:11,Household
+ORD_0003792,10,5000,0,0,Celengan,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,0,15000,200000,15000,2024-12-13 13:14,Household
+ORD_0003793,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,17000,15600,17000,2024-12-13 13:33,Kitchenware
+ORD_0003794,3,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. WONOGIRI,JAWA TENGAH,8500,15000,53858,23500,2024-12-13 15:26,Kitchenware
+ORD_0003795,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA DEPOK,JAWA BARAT,8000,0,20443,8000,2024-12-13 15:28,Kitchenware
+ORD_0003796,1,100,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CIANJUR,JAWA BARAT,15000,0,27000,15000,2024-12-13 15:29,bathroom equipment
+ORD_0003797,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA CILEGON,BANTEN,7500,0,45200,7500,2024-12-13 19:49,Household
+ORD_0003798,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,10000,0,29080,10000,2024-12-13 21:48,bathroom equipment
+ORD_0003799,1,4200,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan oleh Pembeli. Alasan: Tidak ingin membeli lagi,Kargo,SPayLater,KAB. SLEMAN,DI YOGYAKARTA,0,0,0,20000,2024-12-14 06:32,Household
+ORD_0003800,1,600,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA SEMARANG,JAWA TENGAH,14500,0,38960,14500,2024-12-14 08:02,Household
+ORD_0003801,1,500,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,8000,0,21800,8000,2024-12-14 09:58,Household
+ORD_0003802,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Reguler (Cashless),SeaBank Bayar Instan,KAB. SIDOARJO,JAWA TIMUR,0,0,0,15000,2024-12-14 10:53,Household
+ORD_0003803,1,400,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,9500,0,25440,9500,2024-12-14 11:12,Household
+ORD_0003804,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Reguler (Cashless),SeaBank Bayar Instan,KAB. BOGOR,JAWA BARAT,0,0,0,9500,2024-12-14 11:27,Household
+ORD_0003805,1,1400,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. INDRAGIRI HILIR,RIAU,48000,40000,103000,88000,2024-12-14 13:19,Household
+ORD_0003806,4,2900,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,16000,0,53624,16000,2024-12-14 13:57,Household
+ORD_0003807,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. PASURUAN,JAWA TIMUR,19500,0,31652,19500,2024-12-14 15:19,Kitchenware
+ORD_0003808,1,1000,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA BARAT,DKI JAKARTA,0,8000,38228,8000,2024-12-14 18:01,Household
+ORD_0003809,1,600,0,0,Saringan / Strainer,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,0,8000,84830,8000,2024-12-14 18:29,Kitchenware
+ORD_0003810,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KAB. BOGOR,JAWA BARAT,0,9500,10318,9500,2024-12-14 19:32,Household
+ORD_0003811,20,40000,0,0,Keranjang,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA TANGERANG,BANTEN,65000,20000,373200,85000,2024-12-14 20:32,Household
+ORD_0003812,1,250,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,0,0,0,7500,2024-12-14 21:25,Household
+ORD_0003813,1,1700,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. JEMBER,JAWA TIMUR,0,0,0,44000,2024-12-14 21:27,Household
+ORD_0003814,2,3400,0,0,Rak / Rak Serbaguna,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Kargo,Alfamart/Alfamidi/Dan+Dan,KAB. WONOGIRI,JAWA TENGAH,0,0,0,25000,2024-12-15 00:29,Household
+ORD_0003815,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA PUSAT,DKI JAKARTA,0,8000,18576,8000,2024-12-15 08:46,Household
+ORD_0003816,2,400,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,SPayLater,KAB. TANGERANG,BANTEN,0,0,0,8000,2024-12-15 09:37,Kitchenware
+ORD_0003817,10,6000,0,0,Aksesoris ID Card,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Instant (Versi Lama)-SPX Instant (Versi Lama),Online Payment,KAB. TANGERANG,BANTEN,0,0,0,98000,2024-12-15 09:37,Office & Personal Accessories
+ORD_0003818,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KAB. TANGERANG,BANTEN,8000,0,38635,8000,2024-12-15 09:40,Kitchenware
+ORD_0003819,2,2000,0,0,Celengan,1,Selesai,,Same Day-GoSend Same Day,SeaBank Bayar Instan,KAB. TANGERANG,BANTEN,31500,0,72300,31500,2024-12-15 09:54,Household
+ORD_0003820,7,4200,0,0,Aksesoris ID Card,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KAB. TANGERANG,BANTEN,78000,20000,422000,98000,2024-12-15 10:56,Office & Personal Accessories
+ORD_0003821,4,4800,0,0,Toples / Sealware,1,Selesai,,Kargo-J&T Cargo,Saldo ShopeePay,KAB. SERANG,BANTEN,0,20000,161000,20000,2024-12-15 12:58,Kitchenware
+ORD_0003822,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,0,9500,17900,9500,2024-12-15 14:16,Household
+ORD_0003823,2,800,0,0,"Mangkok Sambal / Saus, Nampan / Tray",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,30710,8000,2024-12-15 17:12,Other/Unknown
+ORD_0003824,1,500,0,0,Toples / Sealware,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,19720,8000,2024-12-15 20:08,Kitchenware
+ORD_0003825,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,8000,0,26500,8000,2024-12-15 20:57,Household
+ORD_0003826,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,29800,8000,2024-12-15 23:18,Household
+ORD_0003827,3,3600,0,0,Toples / Sealware,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Kargo,Online Payment,KAB. SERANG,BANTEN,0,0,0,20000,2024-12-15 23:52,Kitchenware
+ORD_0003828,10,400,0,0,Peralatan Makan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA SERANG,BANTEN,7500,0,69500,7500,2024-12-16 09:22,Kitchenware
+ORD_0003829,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,21750,8000,2024-12-16 11:07,Household
+ORD_0003830,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. REJANG LEBONG,BENGKULU,21000,30000,39520,51000,2024-12-16 12:29,bathroom equipment
+ORD_0003831,3,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,8000,0,56120,8000,2024-12-16 15:35,Kitchenware
+ORD_0003832,3,900,0,0,Gantungan Baju / Hanger,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA SERANG,BANTEN,0,0,0,7500,2024-12-16 16:30,Household
+ORD_0003833,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,0,0,10000,2024-12-16 20:55,Household
+ORD_0003834,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. PEMALANG,JAWA TENGAH,22500,0,54500,22500,2024-12-16 22:16,Kitchenware
+ORD_0003835,6,1500,0,0,Lunch Box / Rantang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,1000,15000,83160,16000,2024-12-16 22:19,Kitchenware
+ORD_0003836,3,1500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. INDRAMAYU,JAWA BARAT,30000,0,90400,30000,2024-12-16 22:46,Household
+ORD_0003837,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-J&T Cargo,Online Payment,KOTA PALEMBANG,SUMATERA SELATAN,10000,20000,362000,30000,2024-12-16 22:48,Hardware & Maintenance
+ORD_0003838,10,3000,0,0,Gantungan Baju / Hanger,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA BEKASI,JAWA BARAT,15000,0,167000,15000,2024-12-17 08:28,Household
+ORD_0003839,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,7500,0,53312,7500,2024-12-17 10:49,Household
+ORD_0003840,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA JAKARTA PUSAT,DKI JAKARTA,0,15000,320845,15000,2024-12-17 10:49,Hardware & Maintenance
+ORD_0003841,3,1800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. INDRAMAYU,JAWA BARAT,15000,0,61000,15000,2024-12-17 12:23,Kitchenware
+ORD_0003842,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,8000,0,26000,8000,2024-12-17 14:24,Household
+ORD_0003843,3,4500,0,0,Celengan,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,34000,0,76062,34000,2024-12-17 14:25,Household
+ORD_0003844,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,0,8000,17576,8000,2024-12-17 14:52,Household
+ORD_0003845,1,200,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PALEMBANG,SUMATERA SELATAN,0,17000,15000,17000,2024-12-17 15:17,Kitchenware
+ORD_0003846,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BOGOR,JAWA BARAT,0,8000,20800,8000,2024-12-17 16:13,Household
+ORD_0003847,2,8000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-J&T Cargo,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,1000,20000,651788,21000,2024-12-17 19:48,Hardware & Maintenance
+ORD_0003848,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,8000,0,27000,8000,2024-12-17 20:14,bathroom equipment
+ORD_0003849,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,8000,0,40520,8000,2024-12-17 20:48,Kitchenware
+ORD_0003850,2,2000,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,SeaBank Bayar Instan,KAB. KARAWANG,JAWA BARAT,0,0,0,10000,2024-12-17 21:12,Household
+ORD_0003851,3,3600,0,0,Toples / Sealware,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Kargo-J&T Cargo,Saldo ShopeePay,KAB. SERANG,BANTEN,0,0,0,20000,2024-12-17 22:14,Kitchenware
+ORD_0003852,1,300,0,0,Stempel / Alat Kantor,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. SITUBONDO,JAWA TIMUR,22500,0,133600,22500,2024-12-18 00:21,Office & Personal Accessories
+ORD_0003853,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-J&T Economy,Online Payment,KOTA PONTIANAK,KALIMANTAN BARAT,32500,0,48400,32500,2024-12-18 10:22,Household
+ORD_0003854,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,27936,8000,2024-12-18 11:19,Household
+ORD_0003855,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG,BANTEN,8000,0,29000,8000,2024-12-18 11:34,Household
+ORD_0003856,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA SUKABUMI,JAWA BARAT,0,15000,351000,15000,2024-12-18 12:08,Hardware & Maintenance
+ORD_0003857,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,27000,8000,2024-12-18 14:24,Household
+ORD_0003858,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Agen SPX Express,SeaBank Bayar Instan,KOTA PANGKAL PINANG,BANGKA BELITUNG,8000,10000,39000,18000,2024-12-18 16:04,Kitchenware
+ORD_0003859,3,1500,0,0,Celengan,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),SPayLater,KOTA JAKARTA SELATAN,DKI JAKARTA,89000,0,142097,89000,2024-12-18 18:29,Household
+ORD_0003860,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. BANYUMAS,JAWA TENGAH,6500,10000,23360,16500,2024-12-18 20:41,Kitchenware
+ORD_0003861,2,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. ACEH TENGAH,NANGGROE ACEH DARUSSALAM (NAD),22500,30000,55600,52500,2024-12-18 23:37,Kitchenware
+ORD_0003862,2,2000,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,8000,2024-12-19 05:56,Household
+ORD_0003863,1,500,0,0,Celengan,1,Selesai,,Same Day-GoSend Same Day,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,38500,0,56400,38500,2024-12-19 08:56,Household
+ORD_0003864,1,5000,0,0,Nampan / Tray,1,Selesai,,Kargo-J&T Cargo,SPayLater,KAB. BULELENG,BALI,50000,0,152096,50000,2024-12-19 09:24,Kitchenware
+ORD_0003865,1,300,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,17640,8000,2024-12-19 09:48,Household
+ORD_0003866,11,16500,0,0,Plastik / Wadah Plastik,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,20000,125983,20000,2024-12-19 11:44,Household
+ORD_0003867,3,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TASIKMALAYA,JAWA BARAT,11500,0,58500,11500,2024-12-19 14:35,Kitchenware
+ORD_0003868,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Online Payment,KOTA CILEGON,BANTEN,0,0,0,7500,2024-12-19 16:01,Kitchenware
+ORD_0003869,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. MAGELANG,JAWA TENGAH,5500,10000,22320,15500,2024-12-19 16:08,Kitchenware
+ORD_0003870,1,300,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA CILEGON,BANTEN,7500,0,26480,7500,2024-12-19 17:16,Kitchenware
+ORD_0003871,1,300,0,0,Peralatan Kamar Mandi,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-19 17:17,bathroom equipment
+ORD_0003872,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,8000,0,27000,8000,2024-12-19 17:25,bathroom equipment
+ORD_0003873,1,1200,0,0,Peralatan Makan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA SAMARINDA,KALIMANTAN TIMUR,10500,40000,43120,50500,2024-12-19 17:42,Kitchenware
+ORD_0003874,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. BOGOR,JAWA BARAT,9500,0,31300,9500,2024-12-19 19:21,Household
+ORD_0003875,6,2400,0,0,"Mangkok Sambal / Saus, Nampan / Tray",2,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA PALANGKA RAYA,KALIMANTAN TENGAH,1000,40000,61723,41000,2024-12-19 22:59,Other/Unknown
+ORD_0003876,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA DEPOK,JAWA BARAT,8000,0,48600,8000,2024-12-20 09:03,Household
+ORD_0003877,2,1000,0,0,"Mangkok Sambal / Saus, Peralatan Makan",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. PANDEGLANG,BANTEN,13000,0,42600,13000,2024-12-20 09:47,Other/Unknown
+ORD_0003878,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,Saldo ShopeePay,KAB. PADANG PARIAMAN,SUMATERA BARAT,0,0,0,47500,2024-12-20 11:52,Household
+ORD_0003879,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,8000,0,30120,8000,2024-12-20 13:11,Household
+ORD_0003880,1,1000,0,0,Lunch Box / Rantang,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. SAMBAS,KALIMANTAN BARAT,15500,30000,62920,45500,2024-12-20 14:43,Kitchenware
+ORD_0003881,1,600,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CILACAP,JAWA TENGAH,18500,0,42120,18500,2024-12-20 18:27,Household
+ORD_0003882,2,1000,0,0,Celengan,1,Selesai,,Next Day-JNE YES,Saldo ShopeePay,KOTA DEPOK,JAWA BARAT,18000,0,56228,18000,2024-12-20 20:21,Household
+ORD_0003883,1,1000,0,0,Teko / Jug,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,8000,0,24920,8000,2024-12-20 21:38,Kitchenware
+ORD_0003884,8,9750,0,0,"Botol / Gelas / Mug, Nampan / Tray, Saringan / Strainer",3,Selesai,,Same Day-GoSend Same Day,Saldo ShopeePay,KAB. TANGERANG,BANTEN,17500,0,63000,17500,2024-12-21 14:13,Other/Unknown
+ORD_0003885,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,8000,0,25921,8000,2024-12-21 15:07,Household
+ORD_0003886,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BANDUNG,JAWA BARAT,9000,0,44800,9000,2024-12-21 18:15,Household
+ORD_0003887,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,8000,0,28800,8000,2024-12-21 19:12,Household
+ORD_0003888,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,10000,0,29080,10000,2024-12-21 20:40,Household
+ORD_0003889,13,11850,0,0,"Botol / Gelas / Mug, Tempat Nasi",2,Selesai,,Kargo-J&T Cargo,SPayLater,KAB. KARAWANG,JAWA BARAT,0,15000,90824,15000,2024-12-21 22:34,Other/Unknown
+ORD_0003890,1,300,0,0,Peralatan Kamar Mandi,1,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA PADANG,SUMATERA BARAT,0,0,0,21000,2024-12-22 07:20,bathroom equipment
+ORD_0003891,11,14640,0,0,"Celengan, Peralatan Makan",2,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Kargo,Saldo ShopeePay,KAB. BANDUNG,JAWA BARAT,0,0,0,18000,2024-12-22 07:42,Other/Unknown
+ORD_0003892,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,9500,0,28560,9500,2024-12-22 09:15,Household
+ORD_0003893,1,150,0,0,Botol / Gelas / Mug,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,14520,8000,2024-12-22 12:11,Kitchenware
+ORD_0003894,5,1000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUBANG,JAWA BARAT,13500,0,93040,13500,2024-12-22 12:16,Kitchenware
+ORD_0003895,5,6500,0,0,"Mangkok Sambal / Saus, Peralatan Makan, Plastik / Wadah Plastik",3,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANGKA SELATAN,BANGKA BELITUNG,9500,30000,69120,39500,2024-12-22 12:32,Other/Unknown
+ORD_0003896,1,600,0,0,Plastik / Wadah Plastik,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,0,8000,23000,8000,2024-12-22 13:16,Household
+ORD_0003897,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,28800,8000,2024-12-22 22:32,Household
+ORD_0003898,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,10000,2024-12-23 15:12,Household
+ORD_0003899,2,1200,0,0,"Celengan, Perlengkapan Packing",2,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,8000,2024-12-23 15:22,Other/Unknown
+ORD_0003900,2,1200,0,0,"Celengan, Perlengkapan Packing",2,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KOTA JAKARTA TIMUR,DKI JAKARTA,0,10000,19790,10000,2024-12-23 15:23,Other/Unknown
+ORD_0003901,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,10000,0,29080,10000,2024-12-23 18:51,bathroom equipment
+ORD_0003902,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,8000,0,50504,8000,2024-12-23 19:14,Household
+ORD_0003903,4,1200,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,46000,8000,2024-12-23 20:35,Household
+ORD_0003904,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA UTARA,DKI JAKARTA,8000,0,29912,8000,2024-12-23 20:39,Household
+ORD_0003905,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TANGERANG SELATAN,BANTEN,8000,0,44000,8000,2024-12-23 20:51,Household
+ORD_0003906,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,8000,0,48600,8000,2024-12-23 21:14,Household
+ORD_0003907,12,16640,0,0,"Celengan, Peralatan Makan",2,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. BANDUNG,JAWA BARAT,0,18000,169100,18000,2024-12-22 23:46,Other/Unknown
+ORD_0003908,1,300,0,0,Keranjang,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Reguler (Cashless),Saldo ShopeePay,KAB. KARAWANG,JAWA BARAT,0,0,0,11000,2024-12-23 07:24,Household
+ORD_0003909,5,1000,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,10000,0,57680,10000,2024-12-23 08:51,Household
+ORD_0003910,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,8000,0,48600,8000,2024-12-23 09:30,Household
+ORD_0003911,4,2400,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG BARAT,JAWA BARAT,9000,0,54040,9000,2024-12-24 08:21,Household
+ORD_0003912,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KUNINGAN,JAWA BARAT,1000,15000,17640,16000,2024-12-24 09:04,Kitchenware
+ORD_0003913,1,200,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA PEKANBARU,RIAU,0,21000,6500,21000,2024-12-24 12:55,Kitchenware
+ORD_0003914,3,1140,0,0,"Mangkok Sambal / Saus, Peralatan Makan",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,37400,8000,2024-12-24 14:04,Other/Unknown
+ORD_0003915,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. SUKAMARA,KALIMANTAN TENGAH,110000,0,183000,110000,2024-12-24 15:58,Household
+ORD_0003916,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Reguler (Cashless)-SPX Standard,Indomaret/i.Saku,KAB. PASURUAN,JAWA TIMUR,20000,0,40500,20000,2024-12-24 17:54,bathroom equipment
+ORD_0003917,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-24 18:44,Household
+ORD_0003918,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. MALANG,JAWA TIMUR,23500,0,56640,23500,2024-12-24 23:02,Kitchenware
+ORD_0003919,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Online Payment,KAB. SUMBAWA,NUSA TENGGARA BARAT (NTB),0,0,0,39500,2024-12-24 23:47,Kitchenware
+ORD_0003920,5,3000,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. MANDAILING NATAL,SUMATERA UTARA,40000,0,120086,40000,2024-12-25 08:06,Kitchenware
+ORD_0003921,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TANGERANG,BANTEN,8000,0,26900,8000,2024-12-25 08:08,Household
+ORD_0003922,1,100,0,0,Peralatan Kamar Mandi,1,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KAB. MOJOKERTO,JAWA TIMUR,21500,0,29500,21500,2024-12-25 09:08,bathroom equipment
+ORD_0003923,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KAB. BOGOR,JAWA BARAT,0,9500,15510,9500,2024-12-25 11:50,Household
+ORD_0003924,4,2430,0,0,"Keranjang, Perlengkapan Packing",2,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA BOGOR,JAWA BARAT,0,0,0,8000,2024-12-25 12:37,Other/Unknown
+ORD_0003925,4,2430,0,0,"Keranjang, Perlengkapan Packing",2,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA BOGOR,JAWA BARAT,0,8000,26000,8000,2024-12-25 12:41,Other/Unknown
+ORD_0003926,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,26896,8000,2024-12-25 12:58,Household
+ORD_0003927,2,600,0,0,Spatula,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUBANG,JAWA BARAT,14500,0,47280,14500,2024-12-25 17:15,Kitchenware
+ORD_0003928,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,9500,15850,9500,2024-12-25 20:16,Household
+ORD_0003929,1,1000,0,0,Seal / Baut / Roof,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GOWA,SULAWESI SELATAN,0,0,0,52000,2024-12-25 20:55,Hardware & Maintenance
+ORD_0003930,1,1000,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. GOWA,SULAWESI SELATAN,32000,20000,216280,52000,2024-12-25 20:58,Hardware & Maintenance
+ORD_0003931,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA BEKASI,JAWA BARAT,8000,0,25339,8000,2024-12-26 00:13,bathroom equipment
+ORD_0003932,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,0,0,10000,2024-12-26 02:06,Household
+ORD_0003933,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA PUSAT,DKI JAKARTA,0,0,0,8000,2024-12-26 05:15,Household
+ORD_0003934,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Hemat Kargo,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-26 07:56,Household
+ORD_0003935,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Hemat Kargo,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-26 08:02,Household
+ORD_0003936,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BEKASI,JAWA BARAT,8000,0,27000,8000,2024-12-26 08:09,Household
+ORD_0003937,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,26896,8000,2024-12-26 08:42,Household
+ORD_0003938,10,4000,0,0,Lunch Box / Rantang,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Kargo,Online Payment,KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,15000,2024-12-26 16:21,Kitchenware
+ORD_0003939,10,4000,0,0,Lunch Box / Rantang,1,Selesai,,Kargo-JNE Trucking (JTR),SPayLater,KOTA JAKARTA TIMUR,DKI JAKARTA,0,15000,91900,15000,2024-12-26 16:22,Kitchenware
+ORD_0003940,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,10000,0,29080,10000,2024-12-26 17:28,bathroom equipment
+ORD_0003941,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDAR LAMPUNG,LAMPUNG,16000,0,35320,16000,2024-12-26 18:17,bathroom equipment
+ORD_0003942,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. KARAWANG,JAWA BARAT,10000,0,31992,10000,2024-12-26 18:45,Household
+ORD_0003943,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,9500,0,39500,9500,2024-12-26 19:13,Kitchenware
+ORD_0003944,3,2100,0,0,"Mangkok Sambal / Saus, Peralatan Makan",2,Selesai,,Hemat Kargo-J&T Economy,SeaBank Bayar Instan,KAB. BADUNG,BALI,21000,10000,52944,31000,2024-12-26 19:30,Other/Unknown
+ORD_0003945,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,27000,8000,2024-12-27 06:45,Household
+ORD_0003946,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. BANYUMAS,JAWA TENGAH,16500,0,31420,16500,2024-12-27 09:09,bathroom equipment
+ORD_0003947,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,Reguler (Cashless)-J&T Express,COD (Bayar di Tempat),KAB. TEGAL,JAWA TENGAH,33000,0,102920,33000,2024-12-27 11:07,Household
+ORD_0003948,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA BOGOR,JAWA BARAT,9500,0,27500,9500,2024-12-27 11:49,Household
+ORD_0003949,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,8000,0,39520,8000,2024-12-27 12:56,Kitchenware
+ORD_0003950,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,25900,8000,2024-12-27 13:47,Household
+ORD_0003951,1,12000,0,0,Seal / Baut / Roof,1,Selesai,,Instant (Versi Lama)-GrabExpress Instant (Versi Lama),SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,0,34000,1364500,34000,2024-12-27 15:30,Hardware & Maintenance
+ORD_0003952,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,24920,8000,2024-12-27 16:16,Kitchenware
+ORD_0003953,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,8000,16000,8000,2024-12-27 21:56,Kitchenware
+ORD_0003954,6,1800,0,0,Keranjang,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,SPayLater,KOTA DEPOK,JAWA BARAT,0,0,0,16000,2024-12-28 01:20,Household
+ORD_0003955,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BOGOR,JAWA BARAT,8000,0,40000,8000,2024-12-28 04:57,Kitchenware
+ORD_0003956,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG,JAWA BARAT,0,0,0,9000,2024-12-28 05:37,Household
+ORD_0003957,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG,JAWA BARAT,0,9000,20592,9000,2024-12-28 05:43,Household
+ORD_0003958,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Hemat Kargo,Online Payment,KOTA JAKARTA PUSAT,DKI JAKARTA,0,0,0,8000,2024-12-28 06:51,Household
+ORD_0003959,2,1020,0,0,"Celengan, Perlengkapan Packing",2,Selesai,,Reguler (Cashless)-J&T Express,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,10000,0,30000,10000,2024-12-28 09:02,Other/Unknown
+ORD_0003960,2,400,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-28 10:35,Kitchenware
+ORD_0003961,1,500,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Hemat Kargo,Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,0,0,0,8000,2024-12-28 11:23,Household
+ORD_0003962,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BEKASI,JAWA BARAT,8000,0,22675,8000,2024-12-28 11:37,Household
+ORD_0003963,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,8000,0,44390,8000,2024-12-28 13:47,Household
+ORD_0003964,3,3300,0,0,"Celengan, Keranjang",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,44885,8000,2024-12-28 15:48,Other/Unknown
+ORD_0003965,1,23000,0,0,Baskom / Mangkok Besar,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Kargo,Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,51000,2024-12-28 19:27,Kitchenware
+ORD_0003966,8,1600,0,0,Lunch Box / Rantang,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. PANDEGLANG,BANTEN,28000,0,128764,28000,2024-12-28 21:02,Kitchenware
+ORD_0003967,3,2100,0,0,"Keranjang, Other",2,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,43392,8000,2024-12-29 00:49,Other/Unknown
+ORD_0003968,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,9500,0,30801,9500,2024-12-29 01:10,Household
+ORD_0003969,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA DEPOK,JAWA BARAT,8000,0,21557,8000,2024-12-29 06:53,Household
+ORD_0003970,2,2000,0,0,Celengan,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,0,0,8000,2024-12-29 11:03,Household
+ORD_0003971,2,2400,0,0,"Celengan, Rak / Rak Serbaguna",2,Selesai,,Reguler (Cashless)-SPX Standard,SeaBank Bayar Instan,KOTA TANGERANG,BANTEN,0,10000,33850,10000,2024-12-29 12:06,Other/Unknown
+ORD_0003972,24,4800,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,Online Payment,KOTA PONTIANAK,KALIMANTAN BARAT,0,0,0,167500,2024-12-29 12:19,Kitchenware
+ORD_0003973,1,700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-J&T Economy,COD (Bayar di Tempat),KAB. PESAWARAN,LAMPUNG,5500,40000,29640,45500,2024-12-29 13:49,Household
+ORD_0003974,20,29240,0,0,"Lunch Box / Rantang, Perlengkapan Packing",2,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. PANGANDARAN,JAWA BARAT,9900,20000,234900,29900,2024-12-29 16:30,Other/Unknown
+ORD_0003975,24,4800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA PONTIANAK,KALIMANTAN BARAT,137500,30000,452369,167500,2024-12-29 17:19,Kitchenware
+ORD_0003976,1,50,0,0,Aksesoris ID Card,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,10000,10200,10000,2024-12-29 17:21,Office & Personal Accessories
+ORD_0003977,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUKABUMI,JAWA BARAT,12000,0,48840,12000,2024-12-29 17:35,Household
+ORD_0003978,1,1000,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CIREBON,JAWA BARAT,0,12000,183000,12000,2024-12-29 18:24,Hardware & Maintenance
+ORD_0003979,2,600,0,0,Seal / Baut / Roof,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. CIREBON,JAWA BARAT,12000,0,49880,12000,2024-12-29 18:50,Hardware & Maintenance
+ORD_0003980,1,700,0,0,Rak / Rak Serbaguna,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUKABUMI,JAWA BARAT,2500,10000,25500,12500,2024-12-29 20:17,Household
+ORD_0003981,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,24920,8000,2024-12-29 21:54,Kitchenware
+ORD_0003982,8,8050,0,0,"Botol / Gelas / Mug, Mangkok Sambal / Saus, Other, Plastik / Wadah Plastik",4,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. MERANGIN,JAMBI,5500,30000,69820,35500,2024-12-29 22:16,Other/Unknown
+ORD_0003983,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,26896,8000,2024-12-30 00:49,Household
+ORD_0003984,3,4500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG,BANTEN,16000,0,55550,16000,2024-12-30 05:32,Household
+ORD_0003985,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,8000,20800,8000,2024-12-30 08:57,Household
+ORD_0003986,1,200,0,0,Mangkok Sambal / Saus,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,Online Payment,KAB. SUMBAWA,NUSA TENGGARA BARAT (NTB),0,0,0,39500,2024-12-30 11:51,Kitchenware
+ORD_0003987,10,3500,0,0,Other,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SUBANG,JAWA BARAT,34000,20000,161160,54000,2024-12-30 11:51,Household
+ORD_0003988,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,8000,0,26896,8000,2024-12-30 13:44,Household
+ORD_0003989,1,300,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,24920,8000,2024-12-30 22:45,Kitchenware
+ORD_0003990,1,1500,0,0,Teko / Jug,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,0,0,0,16000,2024-12-30 23:07,Kitchenware
+ORD_0003991,1,150,0,0,Botol / Gelas / Mug,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,0,0,0,8000,2024-12-30 23:57,Kitchenware
+ORD_0003992,4,1200,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG BARAT,JAWA BARAT,9000,0,56068,9000,2024-12-31 05:53,Household
+ORD_0003993,1,1100,0,0,Plastik / Wadah Plastik,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. SIDOARJO,JAWA TIMUR,0,0,0,14000,2024-12-31 11:35,Household
+ORD_0003994,4,800,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-J&T Economy,Online Payment,KAB. PASAMAN,SUMATERA BARAT,10500,30000,71500,40500,2024-12-31 15:47,Kitchenware
+ORD_0003995,3,4500,0,0,Celengan,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,SeaBank Bayar Instan,KOTA BEKASI,JAWA BARAT,0,0,0,16000,2024-12-31 18:46,Household
