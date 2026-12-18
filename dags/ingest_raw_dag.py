@@ -1,6 +1,6 @@
 """Iterasi 1 - Extract & Load: CSV -> DuckDB (schema raw).
 
-Trigger manual (schedule=None). 18 partisi bulanan/Q4 dimuat lewat dynamic task mapping.
+Trigger manual (schedule=None). 14 partisi bulanan/Q4 dimuat lewat dynamic task mapping.
 Pool `duckdb_writer` (1 slot) memastikan hanya satu writer DuckDB pada satu waktu.
 """
 from __future__ import annotations
@@ -21,7 +21,7 @@ from include import loaders
 @dag(
     dag_id="ingest_raw_marketing",
     schedule=None,
-    start_date=datetime(2025, 1, 1),
+    start_date=datetime(2024, 1, 1),
     catchup=False,
     max_active_runs=1,
     default_args={"retries": 1, "retry_delay": timedelta(seconds=15)},
