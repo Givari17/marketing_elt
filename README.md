@@ -1,4 +1,4 @@
-# ETL Marketing - Iterasi 1 (Extract & Load)
+# ELT Marketing - Iterasi 1 (Extract & Load)
 
 CSV -> DuckDB (`raw` schema) lewat Airflow di Docker.
 
