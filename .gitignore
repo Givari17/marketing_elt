@@ -5,3 +5,7 @@ warehouse/*.duckdb.wal
 __pycache__/
 config/airflow.cfg
 idempotency/snapshots/*.json
+
+.pytest_cache/
+
+.pytest_cache/
