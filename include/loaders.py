@@ -228,9 +228,10 @@ def load_file(con, run_id, source, period, path):
 # ---------------------------------------------------------------- titik masuk
 def load_partition(source, period, folder, run_id, db_path=DUCKDB_PATH, data_dir=DATA_DIR):
     """Muat satu partisi. Return dict hasil (status, row_count, quarantined, warnings)."""
-    path = resolve_file(source, folder, data_dir)
     con = duckdb.connect(db_path)
+    path = None
     try:
+        path = resolve_file(source, folder, data_dir)
         # File tidak ada: catat saja, data lama dibiarkan
         if path is None:
             warning = f"file tidak ditemukan di folder '{folder}'"

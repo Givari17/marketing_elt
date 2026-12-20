@@ -1,9 +1,9 @@
 """
-test_schema_evolution.py
-------------------------
+test_schema_reload.py
+---------------------
 Tujuan  : Menguji perubahan kolom antar load: kolom hilang jadi NULL, kolom baru ditambahkan.
 Jenis   : integration (lewat load_partition penuh).
-Catatan : Tes unit untuk prepare_table dan check_columns ditambahkan di Langkah 2.
+Catatan : Tes unit untuk prepare_table dan check_columns: tests/unit/test_schema_evolution.py.
 """
 
 
