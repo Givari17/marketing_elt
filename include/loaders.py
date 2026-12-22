@@ -24,6 +24,15 @@ STATUS_EMPTY = "EMPTY"
 STATUS_MISSING = "MISSING_FILE"
 STATUS_FAILED = "FAILED"
 
+# Objek sementara per load (hilang saat koneksi ditutup):
+#   nama          dibuat oleh              dipakai oleh
+#   CSV_TABLE     read_csv_to_temp         column_mapping, create_staging_view
+#   STAGING_VIEW  create_staging_view      prepare_table, replace_partition, load_file
+#   REJECT_TABLE  DuckDB (store_rejects)   replace_quarantine
+CSV_TABLE = "_csv"
+STAGING_VIEW = "_stg"
+REJECT_TABLE = "reject_errors"
+
 
 # ---------------------------------------------------------------- helper kecil
 def quote_name(name):
@@ -93,9 +102,9 @@ def write_audit(con, run_id, result, file_name):
 
 # ---------------------------------------------------------------- langkah load
 def read_csv_to_temp(con, path):
-    """Baca CSV sekali ke tabel sementara _csv. Baris rusak dicatat DuckDB di reject_errors."""
+    """Baca CSV sekali. Membuat: CSV_TABLE (baris sehat) dan REJECT_TABLE (baris rusak)."""
     con.execute(f"""
-        CREATE OR REPLACE TEMP TABLE _csv AS
+        CREATE OR REPLACE TEMP TABLE {CSV_TABLE} AS
         SELECT * FROM read_csv({quote_text(str(path))},
             all_varchar=true, header=true, null_padding=false,
             sample_size=-1, store_rejects=true)
@@ -103,8 +112,9 @@ def read_csv_to_temp(con, path):
 
 
 def column_mapping(con):
-    """Pasangan (nama asli, nama baru) untuk setiap kolom di _csv."""
-    originals = [row[0] for row in con.execute("DESCRIBE _csv").fetchall()]
+    """Pasangan (nama asli, nama baru) untuk tiap kolom. Butuh: CSV_TABLE."""
+    rows = con.execute(f"DESCRIBE {CSV_TABLE}").fetchall()
+    originals = [row[0] for row in rows]
     mapping, used = [], set()
     for index, original in enumerate(originals):
         new = normalize_column(original, index)
@@ -116,26 +126,30 @@ def column_mapping(con):
 
 
 def create_staging_view(con, mapping, file_name, period):
-    """View _stg: kolom bernama baru + 4 kolom metadata."""
+    """Buat STAGING_VIEW: kolom bernama baru + 4 kolom metadata. Butuh: CSV_TABLE."""
     renamed = ", ".join(f"{quote_name(old)} AS {quote_name(new)}" for old, new in mapping)
     originals = ", ".join(quote_name(old) for old, _ in mapping)
     con.execute(f"""
-        CREATE OR REPLACE TEMP VIEW _stg AS
+        CREATE OR REPLACE TEMP VIEW {STAGING_VIEW} AS
         SELECT {renamed},
                {quote_text(file_name)} AS _source_file,
                {quote_text(period)} AS _period,
                CAST(current_timestamp AS TIMESTAMP) AS _loaded_at,
                md5(CAST(list_value({originals}) AS VARCHAR)) AS _row_hash
-        FROM _csv
+        FROM {CSV_TABLE}
     """)
 
 
 def prepare_table(con, source, new_columns):
-    """Buat tabel raw bila belum ada; tambahkan kolom baru. Return daftar warning."""
+    """Buat tabel raw bila belum ada; tambah kolom baru. Return daftar warning.
+
+    Butuh: STAGING_VIEW (bentuk tabel baru mengikuti view ini).
+    """
     warnings = []
     existing = table_columns(con, source)
     if existing is None:
-        con.execute(f"CREATE TABLE raw.{source} AS SELECT * FROM _stg WHERE false")
+        sql = f"CREATE TABLE raw.{source} AS SELECT * FROM {STAGING_VIEW} WHERE false"
+        con.execute(sql)
         return warnings
     for column in new_columns:
         if column not in existing:
@@ -159,10 +173,12 @@ def check_columns(con, source, new_columns):
 
 
 def replace_partition(con, source, period, new_columns):
-    """Inti idempotensi: hapus partisi lama, isi ulang dari file."""
+    """Inti idempotensi: hapus partisi lama, isi ulang dari STAGING_VIEW."""
     columns = ", ".join(quote_name(c) for c in new_columns + META_COLS)
     con.execute(f"DELETE FROM raw.{source} WHERE _period = ?", [period])
-    con.execute(f"INSERT INTO raw.{source} ({columns}) SELECT {columns} FROM _stg")
+    insert_sql = (f"INSERT INTO raw.{source} ({columns}) "
+                  f"SELECT {columns} FROM {STAGING_VIEW}")
+    con.execute(insert_sql)
 
 
 def clear_quarantine(con, source, period):
@@ -171,18 +187,22 @@ def clear_quarantine(con, source, period):
 
 
 def replace_quarantine(con, run_id, source, period, file_name):
-    """Ganti isi karantina partisi ini. Return jumlah baris yang dikarantina."""
+    """Ganti isi karantina partisi ini. Return jumlah baris yang dikarantina.
+
+    Butuh: REJECT_TABLE (hanya ada jika CSV sudah dibaca lewat read_csv_to_temp).
+    """
     clear_quarantine(con, source, period)
-    if not temp_table_exists(con, "reject_errors"):
+    if not temp_table_exists(con, REJECT_TABLE):
         return 0
-    con.execute("""
+    con.execute(f"""
         INSERT INTO raw._quarantine
         SELECT ?::VARCHAR, ?::VARCHAR, ?::VARCHAR, ?::VARCHAR,
                line, column_name, error_type::VARCHAR, error_message, csv_line,
                CAST(current_timestamp AS TIMESTAMP)
-        FROM reject_errors
+        FROM {REJECT_TABLE}
     """, [run_id, source, period, file_name])
-    return con.execute("SELECT count(DISTINCT line) FROM reject_errors").fetchone()[0]
+    count_sql = f"SELECT count(DISTINCT line) FROM {REJECT_TABLE}"
+    return con.execute(count_sql).fetchone()[0]
 
 
 # ---------------------------------------------------------------- alur per kasus
@@ -197,7 +217,10 @@ def load_empty_file(con, run_id, source, period, file_name):
 
 
 def load_file(con, run_id, source, period, path):
-    """Muat isi file. Dipanggil di dalam transaksi."""
+    """Muat isi file. Dipanggil di dalam transaksi.
+
+    Urutan langkah wajib: objek sementara dari langkah 1 dipakai langkah 2 dan 3.
+    """
     if path.stat().st_size == 0:
         return load_empty_file(con, run_id, source, period, path.name)
 
@@ -206,7 +229,7 @@ def load_file(con, run_id, source, period, path):
     mapping = column_mapping(con)
     new_columns = [new for _, new in mapping]
     create_staging_view(con, mapping, path.name, period)
-    row_count = con.execute("SELECT count(*) FROM _stg").fetchone()[0]
+    row_count = con.execute(f"SELECT count(*) FROM {STAGING_VIEW}").fetchone()[0]
 
     # 2. Sesuaikan schema, lalu ganti partisi
     warnings = prepare_table(con, source, new_columns)
