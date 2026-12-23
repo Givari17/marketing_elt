@@ -7,7 +7,7 @@ Alur    : cari file -> baca CSV -> sesuaikan schema -> ganti partisi -> karantin
 Prinsip : 1. Idempotent : partisi lama dihapus lalu diisi ulang dalam SATU transaksi.
           2. Raw apa adanya : semua kolom VARCHAR, tanpa imputasi atau casting.
           3. Baris rusak (struktur CSV) tidak dimuat, disimpan di raw._quarantine.
-Modul   : ingest/common (konstanta) | audit | quarantine | reader | schema
+Modul   : ingest/common (konstanta) | audit | files | quarantine | reader | schema
 Catatan : - File hilang: data lama dibiarkan. File kosong: partisi dikosongkan.
           - Nama dari modul ingest diimpor ke sini, jadi DAG dan tes tetap memakai
             loaders.<nama> (misalnya loaders.summarize_run).
@@ -16,10 +16,11 @@ import os
 
 import duckdb
 
-from include.config import DATA_DIR, DUCKDB_PATH, resolve_file
+from include.config import DATA_DIR, DUCKDB_PATH
 from include.ingest.audit import create_audit_table, summarize_run, write_audit
 from include.ingest.common import (META_COLS, STAGING_VIEW, STATUS_EMPTY, STATUS_FAILED,
                                    STATUS_MISSING, STATUS_SUCCESS, make_result, quote_name)
+from include.ingest.files import resolve_file
 from include.ingest.quarantine import (clear_quarantine, create_quarantine_table,
                                        replace_quarantine)
 from include.ingest.reader import column_mapping, create_staging_view, read_csv_to_temp

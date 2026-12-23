@@ -7,8 +7,8 @@ Jenis   : unit (fungsi murni, atau DuckDB di memori).
 import duckdb
 import pytest
 
-from include import loaders
-from include.config import normalize_column
+from include.ingest.common import CSV_TABLE
+from include.ingest.reader import column_mapping, normalize_column
 
 
 @pytest.fixture
@@ -19,9 +19,9 @@ def con():
 
 
 def make_csv_table(con, columns):
-    """Buat tabel sementara _csv dengan nama kolom seperti hasil baca CSV."""
+    """Buat CSV_TABLE dengan nama kolom seperti hasil baca CSV."""
     definition = ", ".join(f'"{name}" VARCHAR' for name in columns)
-    con.execute(f"CREATE TEMP TABLE _csv ({definition})")
+    con.execute(f"CREATE TEMP TABLE {CSV_TABLE} ({definition})")
 
 
 @pytest.mark.parametrize("name, expected", [
@@ -38,7 +38,7 @@ def test_normalize_column(name, expected):
 def test_column_mapping_renames_columns(con):
     make_csv_table(con, ["Kota/Kabupaten", "ctr(hypothetical)"])
 
-    mapping = loaders.column_mapping(con)
+    mapping = column_mapping(con)
 
     assert mapping == [
         ("Kota/Kabupaten", "kota_kabupaten"),
@@ -49,6 +49,6 @@ def test_column_mapping_renames_columns(con):
 def test_column_mapping_deduplicates_names(con):
     make_csv_table(con, ["Total Diskon", "total_diskon"])
 
-    new_names = [new for _, new in loaders.column_mapping(con)]
+    new_names = [new for _, new in column_mapping(con)]
 
     assert new_names == ["total_diskon", "total_diskon_dup"]

@@ -2,12 +2,25 @@
 reader.py
 ---------
 Tujuan  : Membaca satu file CSV menjadi objek sementara yang siap dimuat.
-Alur    : read_csv_to_temp -> column_mapping -> create_staging_view.
+Alur    : read_csv_to_temp -> column_mapping (memakai normalize_column) -> create_staging_view.
 Catatan : Spesifik DuckDB (read_csv, store_rejects, list_value).
           Ini salah satu titik yang diganti saat pindah ke Snowflake.
 """
-from include.config import normalize_column
+import re
+import unicodedata
+
 from include.ingest.common import CSV_TABLE, STAGING_VIEW, quote_name, quote_text
+
+
+def normalize_column(name: str, idx: int) -> str:
+    """'Kota/Kabupaten' -> 'kota_kabupaten', 'ctr(hypothetical)' -> 'ctr_hypothetical'."""
+    s = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
+    s = re.sub(r"[^0-9a-zA-Z]+", "_", s.strip().lower()).strip("_")
+    if not s:
+        s = f"col_{idx}"
+    if s[0].isdigit():
+        s = f"c_{s}"
+    return s
 
 
 def read_csv_to_temp(con, path):

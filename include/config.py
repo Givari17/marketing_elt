@@ -1,4 +1,4 @@
-"""Registry sumber data + helper penemu file.
+"""Registry sumber data: apa yang dimuat dan di folder mana.
 
 Struktur folder (relatif terhadap DATA_DIR):
     Oktober/  November/  Desember/   -> 4 dataset bulanan (sales, inventory, meta_ads, google_ads)
@@ -12,8 +12,6 @@ Partisi idempotensi = (source, period):
 from __future__ import annotations
 
 import os
-import re
-import unicodedata
 from pathlib import Path
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "/opt/airflow/data"))
@@ -73,43 +71,3 @@ def build_jobs() -> list[dict]:
         else:
             jobs.append({"source": source, "period": f"{DATA_YEAR}-Q4", "folder": cfg["folder"]})
     return jobs
-
-
-# ---------------------------------------------------------------- helper file
-def _find_dir(root: Path, name: str) -> Path | None:
-    if not root.is_dir():
-        return None
-    for child in root.iterdir():
-        if child.is_dir() and child.name.lower() == name.lower():
-            return child
-    return None
-
-
-def resolve_file(source: str, folder: str, data_dir: Path | None = None) -> Path | None:
-    """Cari file CSV untuk sebuah source di folder. None jika tidak ada.
-    Raise ValueError jika ada lebih dari satu kandidat (ambigu)."""
-    root = Path(data_dir) if data_dir else DATA_DIR
-    d = _find_dir(root, folder)
-    if d is None:
-        return None
-    rx = re.compile(SOURCES[source]["file_regex"], re.IGNORECASE)
-    matches = sorted(p for p in d.iterdir()
-                     if p.is_file() and p.suffix.lower() == ".csv" and rx.search(p.name))
-    if not matches:
-        return None
-    if len(matches) > 1:
-        raise ValueError(f"Ambigu: {len(matches)} file cocok untuk {source} di {d}: "
-                         f"{[m.name for m in matches]}. Perketat file_regex di config.py")
-    return matches[0]
-
-
-# -------------------------------------------------------------- normalisasi
-def normalize_column(name: str, idx: int) -> str:
-    """'Kota/Kabupaten' -> 'kota_kabupaten', 'ctr(hypothetical)' -> 'ctr_hypothetical'."""
-    s = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
-    s = re.sub(r"[^0-9a-zA-Z]+", "_", s.strip().lower()).strip("_")
-    if not s:
-        s = f"col_{idx}"
-    if s[0].isdigit():
-        s = f"c_{s}"
-    return s

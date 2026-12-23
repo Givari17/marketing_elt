@@ -6,7 +6,7 @@ Jenis   : unit (hanya filesystem sementara, tanpa DuckDB).
 """
 import pytest
 
-from include.config import resolve_file
+from include.ingest.files import resolve_file
 
 
 def make_file(data_dir, folder, name):
