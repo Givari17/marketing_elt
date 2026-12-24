@@ -54,6 +54,7 @@ def column_stats(con, source, column):
                count(*) FILTER (WHERE {col} IS NULL OR trim({col}) = '') AS empty,
                count(DISTINCT NULLIF(trim({col}), '')) AS distinct_values,
                count(*) FILTER (WHERE {looks_json}) AS as_json,
+               count(*) FILTER (WHERE {col} LIKE '%:%') AS has_time,
                {casts},
                min(NULLIF(trim({col}), '')) AS example
         FROM raw.{source}
@@ -61,6 +62,13 @@ def column_stats(con, source, column):
     cursor = con.execute(sql)
     names = [item[0] for item in cursor.description]
     return dict(zip(names, cursor.fetchone()))
+
+
+def refine_date_type(type_name, stats):
+    """Nilai yang bisa jadi DATE tetapi memuat jam (ada ':') sebenarnya TIMESTAMP."""
+    if type_name == "DATE" and stats["has_time"] > 0:
+        return "TIMESTAMP"
+    return type_name
 
 
 def guess_type(stats):
@@ -71,7 +79,7 @@ def guess_type(stats):
         return "JSON"
     for type_name in TYPE_ORDER:
         if stats[f"as_{type_name.lower()}"] >= MIN_SHARE * filled:
-            return type_name
+            return refine_date_type(type_name, stats)
     return "TEXT"
 
 
@@ -100,15 +108,15 @@ def show_summary(con, source):
 # ---------------------------------------------------------------- mode 2: detail satu sumber
 def show_detail(con, source):
     print(f"== {source}")
-    print(f"{'kolom':<32}{'kosong%':>8}{'unik':>8}  {'tipe':<10}contoh")
+    print(f"{'kolom':<36}{'kosong%':>8}{'unik':>8}  {'tipe':<10}contoh")
     for column in data_columns(con, source):
         stats = column_stats(con, source, column)
         if stats["total"] == 0:
-            print(f"{column:<32}(tabel kosong)")
+            print(f"{column:<36}(tabel kosong)")
             continue
         empty_pct = 100 * stats["empty"] / stats["total"]
         example = (stats["example"] or "")[:24].replace("\n", " ")
-        print(f"{column:<32}{empty_pct:>8.1f}{stats['distinct_values']:>8}"
+        print(f"{column:<36}{empty_pct:>8.1f}{stats['distinct_values']:>8}"
               f"  {guess_type(stats):<10}{example}")
 
 
