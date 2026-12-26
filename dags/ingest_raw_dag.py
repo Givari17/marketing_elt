@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from airflow.sdk import dag, task, get_current_context
+from airflow.sdk import Asset, dag, task, get_current_context
 
 try:  # lokasi class exception bisa berbeda antar versi Airflow 3.x
     from airflow.sdk.exceptions import AirflowSkipException
@@ -53,9 +53,15 @@ def ingest_raw_marketing():
         for source, period, status, n, q, warn in rows:
             print(f"{source:<16}{period:<10}{status:<14}{n:>8}{(q or 0):>12}  {warn or ''}")
 
+    # Sukses hanya jika tidak ada load yang gagal -> memicu DAG dbt
+    @task(trigger_rule="none_failed", outlets=[Asset("duckdb://marketing/raw")])
+    def raw_ready():
+        print("raw siap ditransformasi")
+
     init = init_warehouse()
     loaded = load_partition.expand(job=build_jobs())
     init >> loaded >> summarize()
+    loaded >> raw_ready()
 
 
 ingest_raw_marketing()

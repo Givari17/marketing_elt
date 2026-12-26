@@ -1,0 +1,31 @@
+version: 2
+models:
+  - name: stg_meta_ads
+    columns:
+      - {name: ad_date, tests: [not_null]}
+      - {name: ad_id, tests: [not_null]}
+  - name: stg_google_ads
+    columns:
+      - {name: ad_date, tests: [not_null]}
+      - {name: ad_id, tests: [not_null]}
+      - name: device
+        tests:
+          - accepted_values: {arguments: {values: [mobile, desktop, tablet]}}
+  - name: stg_sales
+    columns:
+      - {name: order_id, tests: [not_null, unique]}
+      - {name: ordered_at, tests: [not_null]}
+      - name: order_status
+        tests:
+          - accepted_values: {arguments: {values: [selesai, batal]}}
+  - name: stg_inventory
+    columns:
+      - {name: inventory_date, tests: [not_null]}
+      - {name: store_id, tests: [not_null]}
+      - {name: product_id, tests: [not_null]}
+  - name: stg_ga4
+    columns:
+      - {name: event_date, tests: [not_null]}
+  - name: stg_email_marketing
+    columns:
+      - {name: email_id, tests: [not_null, unique]}

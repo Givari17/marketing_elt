@@ -1,0 +1,21 @@
+select
+    {{ clean_text('order_id') }}                as order_id,
+    try_strptime({{ clean_text('waktu_pesanan_dibuat') }}, '%Y-%m-%d %H:%M') as ordered_at,
+    lower({{ clean_text('status_pesanan') }})   as order_status,
+    {{ clean_text('alasan_pembatalan') }}       as cancel_reason,
+    {{ clean_text('opsi_pengiriman') }}         as shipping_option,
+    {{ clean_text('metode_pembayaran') }}       as payment_method,
+    {{ clean_text('kota_kabupaten') }}          as city,
+    {{ clean_text('provinsi') }}                as province,
+    {{ clean_text('product_categories') }}      as product_categories,
+    {{ clean_text('product_segment') }}         as product_segment,
+    {{ to_int('total_qty') }}                   as total_qty,
+    {{ to_int('total_returned_qty') }}          as returned_qty,
+    {{ to_num('total_weight_gr') }}             as total_weight_gr,
+    {{ to_num('total_diskon') }}                as total_discount,
+    {{ to_num('total_pembayaran') }}            as total_payment,
+    {{ to_num('perkiraan_ongkos_kirim') }}      as est_shipping_fee,
+    {{ to_num('ongkos_kirim_dibayar_oleh_pembeli') }}  as shipping_paid_by_buyer,
+    {{ to_num('estimasi_potongan_biaya_pengiriman') }} as est_shipping_discount,
+    _period, _source_file, _loaded_at, _row_hash
+from {{ source('raw', 'sales') }}

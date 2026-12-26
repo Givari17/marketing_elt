@@ -1,0 +1,27 @@
+select
+    {{ to_date('"date"') }}          as ad_date,
+    {{ clean_text('ad_id') }}        as ad_id,
+    {{ clean_text('adset_id') }}     as adset_id,
+    {{ clean_text('campaign_id') }}  as campaign_id,
+    {{ clean_text('campaign_name') }} as campaign_name,
+    {{ clean_text('objective') }}    as objective,
+    {{ clean_text('budget_type') }}  as budget_type,
+    {{ clean_text('audience_type') }} as audience_type,
+    {{ clean_text('placement') }}    as placement,
+    {{ clean_text('age_range') }}    as age_range,
+    {{ clean_text('gender') }}       as gender,
+    {{ clean_text('creative_type') }} as creative_type,
+    {{ clean_text('hook') }}         as hook,
+    {{ clean_text('cta') }}          as cta,
+    {{ to_date('publish_date') }}    as publish_date,
+    {{ to_num('spend') }}            as spend,
+    {{ to_int('impressions') }}      as impressions,
+    {{ to_int('reach') }}            as reach,
+    {{ to_int('link_clicks') }}      as link_clicks,
+    {{ to_int('landing_page_views') }} as landing_page_views,
+    {{ to_int('add_to_cart') }}      as add_to_cart,
+    {{ to_int('purchases') }}        as purchases,
+    {{ to_num('revenue') }}          as revenue,
+    -- rasio (ctr, cpc, cpm, cpa, roas, frequency) dihitung ulang di mart
+    _period, _source_file, _loaded_at, _row_hash
+from {{ source('raw', 'meta_ads') }}

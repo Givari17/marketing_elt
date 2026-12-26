@@ -1,0 +1,5 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables: [{name: meta_ads}, {name: google_ads}, {name: sales}, {name: inventory}, {name: ga4}, {name: email_marketing}]
