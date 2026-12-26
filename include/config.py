@@ -16,7 +16,7 @@ from pathlib import Path
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "/opt/airflow/data"))
 DUCKDB_PATH = os.getenv("DUCKDB_PATH", "/opt/airflow/warehouse/marketing.duckdb")
-DATA_YEAR = os.getenv("DATA_YEAR", "2025")
+DATA_YEAR = os.getenv("DATA_YEAR", "2024")
 
 POOL_NAME = "duckdb_writer"
 

@@ -17,11 +17,11 @@ class Env:
 
     header = "ad_id,date,impressions,spend,purchases,revenue"
     rows = [
-        "A1,2025-10-01,100,5.0,2,20.0",
-        "A2,2025-10-02,200,8.0,3,30.0",
-        "A3,2025-10-03,300,9.0,4,40.0",
+        "A1,2024-10-01,100,5.0,2,20.0",
+        "A2,2024-10-02,200,8.0,3,30.0",
+        "A3,2024-10-03,300,9.0,4,40.0",
     ]
-    bad_row = "A4,2025-10-04,400"  # kolom kurang dari header
+    bad_row = "A4,2024-10-04,400"  # kolom kurang dari header
 
     def __init__(self, tmp_path):
         self.db_path = str(tmp_path / "test.duckdb")
@@ -38,7 +38,7 @@ class Env:
         file.write_text("\n".join([header] + rows) + "\n")
         return file
 
-    def load(self, folder="Oktober", period="2025-10"):
+    def load(self, folder="Oktober", period="2024-10"):
         return loaders.load_partition(
             "meta_ads", period, folder, "test-run",
             db_path=self.db_path, data_dir=self.data_dir,

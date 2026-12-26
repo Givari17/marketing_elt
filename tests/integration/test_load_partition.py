@@ -13,7 +13,7 @@ def test_first_load_inserts_rows(env):
 
     assert result["status"] == "SUCCESS"
     assert result["row_count"] == 3
-    assert env.fingerprint("2025-10")[0] == 3
+    assert env.fingerprint("2024-10")[0] == 3
 
 
 def test_missing_file_keeps_old_data(env):
@@ -24,7 +24,7 @@ def test_missing_file_keeps_old_data(env):
     result = env.load()
 
     assert result["status"] == "MISSING_FILE"
-    assert env.fingerprint("2025-10")[0] == 3
+    assert env.fingerprint("2024-10")[0] == 3
 
 
 def test_empty_file_clears_partition(env):
@@ -35,4 +35,4 @@ def test_empty_file_clears_partition(env):
     result = env.load()
 
     assert result["status"] == "EMPTY"
-    assert env.fingerprint("2025-10")[0] == 0
+    assert env.fingerprint("2024-10")[0] == 0

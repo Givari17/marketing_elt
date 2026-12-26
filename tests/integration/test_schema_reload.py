@@ -15,7 +15,7 @@ def test_missing_column_becomes_null(env):
     env.write_csv("Oktober", short_rows, header="ad_id,date,impressions,spend,purchases")
     result = env.load()
 
-    revenues = env.query("SELECT revenue FROM raw.meta_ads WHERE _period = '2025-10'")
+    revenues = env.query("SELECT revenue FROM raw.meta_ads WHERE _period = '2024-10'")
     assert all(value is None for (value,) in revenues)
     assert any("revenue" in warning for warning in result["warnings"])
 

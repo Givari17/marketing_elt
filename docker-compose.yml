@@ -28,7 +28,7 @@ x-airflow-common:
     PYTHONPATH: /opt/airflow
     DATA_DIR: /opt/airflow/data
     DUCKDB_PATH: /opt/airflow/warehouse/marketing.duckdb
-    DATA_YEAR: ${DATA_YEAR:-2025}
+    DATA_YEAR: ${DATA_YEAR:-2024}
   volumes:
     - ${AIRFLOW_PROJ_DIR:-.}/dags:/opt/airflow/dags
     - ${AIRFLOW_PROJ_DIR:-.}/logs:/opt/airflow/logs

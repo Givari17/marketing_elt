@@ -21,14 +21,14 @@ def force_error_after_partition_replaced(monkeypatch):
 def test_error_rolls_back_partition(env, monkeypatch):
     env.write_csv("Oktober", env.rows)
     env.load()
-    before = env.fingerprint("2025-10")
+    before = env.fingerprint("2024-10")
 
-    env.write_csv("Oktober", env.rows + ["A9,2025-10-09,900,1.0,1,10.0"])
+    env.write_csv("Oktober", env.rows + ["A9,2024-10-09,900,1.0,1,10.0"])
     force_error_after_partition_replaced(monkeypatch)
     with pytest.raises(RuntimeError):
         env.load()
 
-    assert env.fingerprint("2025-10") == before
+    assert env.fingerprint("2024-10") == before
 
 
 def test_error_is_recorded_as_failed_in_audit(env, monkeypatch):
