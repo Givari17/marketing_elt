@@ -38,6 +38,7 @@ x-airflow-common:
     - ${AIRFLOW_PROJ_DIR:-.}/warehouse:/opt/airflow/warehouse
     - ${AIRFLOW_PROJ_DIR:-.}/Data:/opt/airflow/data
     - ${AIRFLOW_PROJ_DIR:-.}/dbt:/opt/airflow/dbt
+    - ${AIRFLOW_PROJ_DIR:-.}/soda:/opt/airflow/soda
   user: "${AIRFLOW_UID:-50000}:0"
   depends_on:
     &airflow-common-depends-on

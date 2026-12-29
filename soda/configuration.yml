@@ -1,0 +1,5 @@
+data_source marketing:
+  type: duckdb
+  path: ${DUCKDB_PATH}
+  read_only: true
+  schema: raw

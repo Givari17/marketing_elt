@@ -1,0 +1,75 @@
+# Gerbang kualitas raw. FAIL menghentikan dbt; WARN hanya dicatat.
+checks for meta_ads:
+  - row_count > 0
+  - period_count = 3:
+      period_count query: SELECT count(DISTINCT _period) FROM raw.meta_ads
+  - missing_count(ad_id) = 0
+  - missing_count(date) = 0
+  - missing_count(impressions) = 0
+  - missing_count(spend) = 0
+  - missing_count(purchases) = 0
+  - missing_count(revenue) = 0
+  - duplicate_count(ad_id, date) = 0
+
+checks for google_ads:
+  - row_count > 0
+  - period_count = 3:
+      period_count query: SELECT count(DISTINCT _period) FROM raw.google_ads
+  - missing_count(ad_id) = 0
+  - missing_count(ad_date) = 0
+  - duplicate_count(ad_id, ad_date) = 0
+  # sebagian kecil nilai memang kosong di sumber
+  - missing_percent(clicks):
+      warn: when > 0
+      fail: when > 10
+  - missing_percent(impressions):
+      warn: when > 0
+      fail: when > 10
+  - missing_percent(cost):
+      warn: when > 0
+      fail: when > 10
+  - missing_percent(conversions):
+      warn: when > 0
+      fail: when > 10
+
+checks for sales:
+  - row_count > 0
+  - period_count = 3:
+      period_count query: SELECT count(DISTINCT _period) FROM raw.sales
+  - missing_count(order_id) = 0
+  - missing_count(status_pesanan) = 0
+  - missing_count(waktu_pesanan_dibuat) = 0
+  - missing_count(total_pembayaran) = 0
+  - duplicate_count(order_id) = 0
+
+checks for inventory:
+  - row_count > 0
+  - period_count = 3:
+      period_count query: SELECT count(DISTINCT _period) FROM raw.inventory
+  - missing_count(store_id) = 0
+  - missing_count(product_id) = 0
+  - missing_count(date) = 0
+  - missing_count(inventory_level) = 0
+  - missing_count(units_sold) = 0
+  - duplicate_count(store_id, product_id, date) = 0
+
+checks for ga4:
+  - row_count > 0
+  - missing_count(event_date) = 0
+  - missing_count(event_name) = 0
+  - missing_count(user_pseudo_id) = 0
+
+checks for email_marketing:
+  - row_count > 0
+  - duplicate_count(email_id) = 0
+  # sumber punya 1 baris kosong (dibuang di staging)
+  - missing_count(email_id):
+      warn: when > 0
+      fail: when > 1
+  - missing_count(subject):
+      warn: when > 0
+      fail: when > 1
+
+checks for _quarantine:
+  - row_count:
+      warn: when > 0

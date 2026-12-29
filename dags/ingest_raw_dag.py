@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
+from airflow.providers.standard.operators.bash import BashOperator
 from airflow.sdk import Asset, dag, task, get_current_context
 
 try:  # lokasi class exception bisa berbeda antar versi Airflow 3.x
@@ -58,10 +59,21 @@ def ingest_raw_marketing():
     def raw_ready():
         print("raw siap ditransformasi")
 
+    # Gerbang Soda: exit 0 = lolos, 1 = warning (lanjut), >=2 = gagal (dbt tidak dipicu)
+    soda_scan_raw = BashOperator(
+        task_id="soda_scan_raw",
+        bash_command=("/opt/airflow/soda_venv/bin/soda scan -d marketing "
+                      "-c /opt/airflow/soda/configuration.yml /opt/airflow/soda/checks/raw.yml; "
+                      "rc=$?; [ $rc -le 1 ]"),
+        pool=POOL_NAME,
+        trigger_rule="none_failed",
+        retries=0,
+    )
+
     init = init_warehouse()
     loaded = load_partition.expand(job=build_jobs())
     init >> loaded >> summarize()
-    loaded >> raw_ready()
+    loaded >> soda_scan_raw >> raw_ready()
 
 
 ingest_raw_marketing()

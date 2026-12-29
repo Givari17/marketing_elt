@@ -8,3 +8,10 @@ RUN pip install --no-cache-dir "apache-airflow==${AIRFLOW_VERSION}" -r /requirem
 COPY dbt/requirements.txt /dbt-requirements.txt
 RUN python -m venv /opt/airflow/dbt_venv && \
     PIP_USER=false /opt/airflow/dbt_venv/bin/pip install --no-cache-dir -r /dbt-requirements.txt
+
+# Soda di venv terpisah; telemetry dimatikan
+COPY soda/requirements.txt /soda-requirements.txt
+RUN python -m venv /opt/airflow/soda_venv && \
+    PIP_USER=false /opt/airflow/soda_venv/bin/pip install --no-cache-dir -r /soda-requirements.txt && \
+    mkdir -p /home/airflow/.soda && \
+    echo "send_anonymous_usage_stats: false" > /home/airflow/.soda/config.yml
