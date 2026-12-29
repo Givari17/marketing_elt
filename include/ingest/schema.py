@@ -47,5 +47,5 @@ def check_columns(con, source, new_columns):
     required = SOURCES[source]["required_columns"]
     required_missing = [c for c in required if c not in new_columns]
     if required_missing:
-        warnings.append(f"kolom WAJIB hilang: {required_missing}")
+        raise ValueError(f"kolom WAJIB hilang: {required_missing}")
     return warnings

@@ -5,6 +5,7 @@ Tujuan  : Menguji perubahan kolom antar load: kolom hilang jadi NULL, kolom baru
 Jenis   : integration (lewat load_partition penuh).
 Catatan : Tes unit untuk prepare_table dan check_columns: tests/unit/test_schema_evolution.py.
 """
+import pytest
 
 
 def test_missing_column_becomes_null(env):
@@ -13,11 +14,11 @@ def test_missing_column_becomes_null(env):
 
     short_rows = [row.rsplit(",", 1)[0] for row in env.rows]  # buang kolom revenue
     env.write_csv("Oktober", short_rows, header="ad_id,date,impressions,spend,purchases")
-    result = env.load()
+    with pytest.raises(ValueError, match="revenue"):
+        env.load()
 
     revenues = env.query("SELECT revenue FROM raw.meta_ads WHERE _period = '2024-10'")
-    assert all(value is None for (value,) in revenues)
-    assert any("revenue" in warning for warning in result["warnings"])
+    assert revenues and all(value is not None for (value,) in revenues)  # data lama utuh
 
 
 def test_new_column_is_added_to_table(env):

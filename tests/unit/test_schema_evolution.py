@@ -47,12 +47,13 @@ def test_prepare_table_adds_new_column(con):
 
 
 def test_check_columns_warns_about_missing_column(con):
-    make_stg(con, ["ad_id", "revenue"])
-    schema.prepare_table(con, "meta_ads", ["ad_id", "revenue"])
+    required = SOURCES["meta_ads"]["required_columns"]
+    make_stg(con, required + ["hook"])
+    schema.prepare_table(con, "meta_ads", required + ["hook"])
 
-    warnings = schema.check_columns(con, "meta_ads", ["ad_id"])
+    warnings = schema.check_columns(con, "meta_ads", required)
 
-    assert any("revenue" in warning for warning in warnings)
+    assert any("hook" in warning for warning in warnings)
 
 
 def test_check_columns_has_no_warning_when_complete(con):

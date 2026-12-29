@@ -5,7 +5,7 @@ CSV -> DuckDB (`raw` schema) lewat Airflow di Docker.
 ## Struktur
 ```
 Data/                    <- taruh data kamu di sini (Oktober/, November/, Desember/, G4/, Email marketing/)
-dags/ingest_raw_dag.py   <- DAG + dynamic task mapping (6 sumber x periode = 18 partisi)
+dags/ingest_raw_dag.py   <- DAG + dynamic task mapping (6 sumber x periode = 14 partisi)
 include/config.py        <- registry sumber, regex nama file, kolom wajib
 include/loaders.py       <- logika load idempoten
 idempotency/             <- uji idempotensi (terpisah dari infra; lihat idempotency/README.md)
@@ -65,7 +65,7 @@ Ulangi 2-3 kali. Jangan ambil snapshot saat DAG berjalan.
 ## Catatan
 - **DuckDB single-writer & pool.** DuckDB tidak mengizinkan proses lain membuka file `.duckdb` selama ada
   proses yang memegang koneksi tulis, termasuk koneksi `read_only=True`. Pool `duckdb_writer` (1 slot) hanya
-  mengatur task Airflow, sehingga 18 partisi + `init_warehouse` + `summarize` berjalan berurutan walaupun worker
+  mengatur task Airflow, sehingga 14 partisi + `init_warehouse` + `summarize` berjalan berurutan walaupun worker
   Celery punya banyak proses. Proses di luar Airflow (DBeaver, python di terminal, `snapshot.py`) tidak terlihat
   oleh pool, jadi **jangan membuka file `.duckdb` saat DAG berjalan**. Tunggu DAG selesai, lalu buka
   (`read_only=True` aman setelah itu).
