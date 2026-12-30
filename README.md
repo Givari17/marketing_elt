@@ -1,4 +1,4 @@
-# ELT Marketing - Iterasi 1 (Extract & Load)
+# ELT Marketing - (Extract & Load)
 
 CSV -> DuckDB (`raw` schema) lewat Airflow di Docker.
 
@@ -39,7 +39,7 @@ airflow-worker, airflow-triggerer (+ flower opsional).
 ## Pengujian
 
 Pengujian dibagi dua. Uji manual sekarang hanya untuk Tahap 1 dan idempotensi.
-Skenario handling missing dikerjakan sebagai tes otomatis di Iterasi 2.
+Skenario handling missing dikerjakan sebagai tes otomatis.
 
 ### Tahap 1: run pertama
 1. Jalankan infrastruktur sesuai bagian "Menjalankan" sampai UI `localhost:8080` muncul.
@@ -57,7 +57,7 @@ python idempotency/compare.py run1 run2  # harus PASS
 ```
 Ulangi 2-3 kali. Jangan ambil snapshot saat DAG berjalan.
 
-### Iterasi 2: Pytest & Soda
+### Pytest & Soda
 - **Pytest** menguji logika kode (tanpa Docker): file hilang, file kosong, kolom hilang, baris rusak
   dikarantina, data berubah hanya mengubah partisinya.
 - **Soda** menguji isi tabel di warehouse: kolom wajib kosong, duplikat, jumlah baris.
@@ -76,4 +76,4 @@ Ulangi 2-3 kali. Jangan ambil snapshot saat DAG berjalan.
 - **Karantina** memakai fitur `store_rejects` DuckDB dan hanya menangkap kerusakan struktur CSV (kolom kurang/lebih,
   kutip tak tertutup, baris terlalu panjang, encoding). `null_padding=false`, jadi baris dengan kolom kurang dari header
   ikut dikarantina, tidak diisi NULL. Nilai kosong yang sah (sel kosong dengan jumlah kolom benar) tetap dimuat apa adanya.
-- Google Ads: katalogmu menyebut header & sample row tidak sejajar. Raw layer memuat apa adanya; perbaikan di staging (Iterasi 2).
+- Google Ads: Header & sample row tidak sejajar. Raw layer memuat apa adanya; perbaikan di staging.
