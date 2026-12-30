@@ -62,7 +62,7 @@ def main():
     con.close()
 
     if not result:
-        sys.exit("Snapshot kosong: jalankan DAG sampai selesai dulu.")
+        sys.exit("Snapshot kosong: jalankan DAG sampai selesai.")
 
     OUT_DIR.mkdir(exist_ok=True)
     out_file = OUT_DIR / f"{name}.json"
